@@ -679,7 +679,39 @@
     {
       "category": "Growth",
       "date": "2026-11-30"
+    },
+    {
+      "category": "Cultural Traditions",
+      "date": "2026-12-01"
+    },
+    {
+      "category": "Weather & Small Talk",
+      "date": "2026-12-01"
+    },
+    {
+      "category": "Hope",
+      "date": "2026-12-01"
+    },
+    {
+      "category": "Gratitude",
+      "date": "2026-12-01"
+    },
+    {
+      "category": "Celebrations & Parties",
+      "date": "2026-12-01"
+    },
+    {
+      "category": "Agreeing & Disagreeing",
+      "date": "2026-12-01"
+    },
+    {
+      "category": "Daily Routine",
+      "date": "2026-12-01"
+    },
+    {
+      "category": "Strength",
+      "date": "2026-12-01"
     }
   ],
-  "last_updated": "2026-11-30T08:39:09.738569"
+  "last_updated": "2026-12-01T16:16:40.868755"
 }
