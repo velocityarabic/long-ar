@@ -743,7 +743,39 @@
     {
       "category": "Doctor & Pharmacy",
       "date": "2026-12-02"
+    },
+    {
+      "category": "Friendship",
+      "date": "2026-12-04"
+    },
+    {
+      "category": "Hotel & Accommodation",
+      "date": "2026-12-04"
+    },
+    {
+      "category": "Public Transportation",
+      "date": "2026-12-04"
+    },
+    {
+      "category": "Asking for Directions",
+      "date": "2026-12-04"
+    },
+    {
+      "category": "Hobbies & Free Time",
+      "date": "2026-12-04"
+    },
+    {
+      "category": "Coffee Shop & Bakery",
+      "date": "2026-12-04"
+    },
+    {
+      "category": "Kindness",
+      "date": "2026-12-04"
+    },
+    {
+      "category": "Dating & Romance",
+      "date": "2026-12-04"
     }
   ],
-  "last_updated": "2026-12-02T21:43:46.008920"
+  "last_updated": "2026-12-04T01:31:58.858410"
 }
