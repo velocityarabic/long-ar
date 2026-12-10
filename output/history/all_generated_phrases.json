@@ -92271,7 +92271,399 @@
       "transliteration": "nata naw al-ʿishāʾ fī nafs al-mawʿid kull yawm",
       "category": "Family & Home",
       "generated_at": "2026-12-09T11:39:19.003991"
+    },
+    {
+      "english": "Joy is bubbling up again, wow.",
+      "arabic": "الفرح يتفجّر فيني من جديد، يا سلام.",
+      "transliteration": "al-farH yitfajjir fiy min jadeed, ya salaam.",
+      "category": "Joy",
+      "generated_at": "2026-12-10T14:36:13.431081"
+    },
+    {
+      "english": "I can actually feel my smile.",
+      "arabic": "أنا أقدر أحس بابتسامتي فعلًا.",
+      "transliteration": "ana aqdar uHiss bi-ibtisaamati fi'lan.",
+      "category": "Joy",
+      "generated_at": "2026-12-10T14:36:13.431081"
+    },
+    {
+      "english": "Everything feels like it’s going right.",
+      "arabic": "كل شيء كأنه ماشي في الطريق الصحيح.",
+      "transliteration": "kull shay ka'annah maashi fi aT-Ṭareeq aS-SaHiiH.",
+      "category": "Joy",
+      "generated_at": "2026-12-10T14:36:13.431081"
+    },
+    {
+      "english": "Today I’m enjoying the little moments.",
+      "arabic": "اليوم أنا مبسوط بذكريات اللحظات الصغيرة.",
+      "transliteration": "alyawm ana mabsuT bi-DhikaRay al-luHath as-saghiiRah.",
+      "category": "Joy",
+      "generated_at": "2026-12-10T14:36:13.431081"
+    },
+    {
+      "english": "My heart feels warm and bright.",
+      "arabic": "قلبي دافئ ومشرق.",
+      "transliteration": "qalbi daafi' wa mushriq.",
+      "category": "Joy",
+      "generated_at": "2026-12-10T14:36:13.431081"
+    },
+    {
+      "english": "I’m grateful, and I want to share it.",
+      "arabic": "أنا ممتن، وأبغى أشارك هالفرح.",
+      "transliteration": "ana mUhtann, wa abghaa ushaarik hāal-farH.",
+      "category": "Joy",
+      "generated_at": "2026-12-10T14:36:13.431081"
+    },
+    {
+      "english": "I just laughed at something small.",
+      "arabic": "أنا ضحكت على شي بسيط الآن.",
+      "transliteration": "ana Dahikt 'alaa shay basiiT al-aan.",
+      "category": "Joy",
+      "generated_at": "2026-12-10T14:36:13.431081"
+    },
+    {
+      "english": "I need first aid right now",
+      "arabic": "أحتاج مساعدة إسعاف أولي الآن",
+      "transliteration": "aHTAaju mUSAa'adat isAA'af awali an aLAan",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-10T14:36:13.431081"
+    },
+    {
+      "english": "Call an ambulance for an asthma attack",
+      "arabic": "اتصلوا بالإسعاف لهجمة ربو عندي",
+      "transliteration": "ittasiluu bil-IS'aaf lahijmat raboo' 'indii",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-10T14:36:13.431081"
+    },
+    {
+      "english": "My lips are turning blue, help",
+      "arabic": "شفاهي تتحول إلى اللون الأزرق، ساعدوني",
+      "transliteration": "shafayyaa tatahawwalu ilaa al-lawn al-azraq, saa'idUunii",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-10T14:36:13.431081"
+    },
+    {
+      "english": "I swallowed a pill, I feel sick",
+      "arabic": "ابتلعت حبة دواء، أشعر بالغثيان",
+      "transliteration": "ibtala'At Habbat dawaa', asha'uru bil-ghithyaan",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-10T14:36:13.431081"
+    },
+    {
+      "english": "I think it was food poisoning",
+      "arabic": "أظن أن هذا تسمم غذائي",
+      "transliteration": "aZunn annaa hadaa تسمم ghidaa'ii",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-10T14:36:13.431081"
+    },
+    {
+      "english": "I have a bad burn on my face",
+      "arabic": "عندي حرق شديد في وجهي",
+      "transliteration": "indii HarQu shadiidun fii wajhii",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-10T14:36:13.431081"
+    },
+    {
+      "english": "Someone passed out, call help",
+      "arabic": "شخص أغمي عليه، اتصلوا بالمساعدة",
+      "transliteration": "shakhS aGHii 'alayhi, ittasiluu bil-musa'ada",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-10T14:36:13.431081"
+    },
+    {
+      "english": "Excuse me, where is the parking?",
+      "arabic": "عفوًا، أين موقف السيارات؟",
+      "transliteration": "Afwan, ayna mawqif as-sayyarat?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-10T14:36:13.431081"
+    },
+    {
+      "english": "How do I get to the mall?",
+      "arabic": "كيف أصل إلى المول؟",
+      "transliteration": "Kaifa asilu ila al-mawl?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-10T14:36:13.431081"
+    },
+    {
+      "english": "Can you show me the tram stop?",
+      "arabic": "هل يمكنك إرشادي إلى محطة الترام؟",
+      "transliteration": "Hal yumkinuka irshadi ila maHattat at-tram?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-10T14:36:13.431081"
+    },
+    {
+      "english": "What street is the bus on?",
+      "arabic": "على أي شارع يمرّ الباص؟",
+      "transliteration": "Ala ay shaari' yamurr al-baas?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-10T14:36:13.431081"
+    },
+    {
+      "english": "Where can I buy a ticket nearby?",
+      "arabic": "أين أستطيع شراء التذكرة قريبًا؟",
+      "transliteration": "Ayna astati' sharاء at-tadhkira qariban?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-10T14:36:13.431081"
+    },
+    {
+      "english": "Which way is north from here?",
+      "arabic": "أي اتجاه هو الشمال من هنا؟",
+      "transliteration": "Ay ittijah huwa ash-shimaal min huna?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-10T14:36:13.431081"
+    },
+    {
+      "english": "How do I reach the pedestrian bridge?",
+      "arabic": "كيف أصل إلى الجسر للمشاة؟",
+      "transliteration": "Kaifa asilu ila al-jisr lil-mushat?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-10T14:36:13.431081"
+    },
+    {
+      "english": "Where do I buy a monthly pass?",
+      "arabic": "أين أشتري تذكرة شهرية؟",
+      "transliteration": "Aين Aشتari tazkirah shahria?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-10T14:36:13.431081"
+    },
+    {
+      "english": "Can I pay with Apple Pay here?",
+      "arabic": "هل يمكنني الدفع عبر Apple Pay هنا؟",
+      "transliteration": "Hal yumkinuni ad-daf' 'abra Apple Pay huna?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-10T14:36:13.431081"
+    },
+    {
+      "english": "Is there a student discount?",
+      "arabic": "هل يوجد خصم للطلاب؟",
+      "transliteration": "Hal yujad khasm lil-tuWWab?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-10T14:36:13.431081"
+    },
+    {
+      "english": "Do I need to wear a mask?",
+      "arabic": "هل لازم ألبس كمامة؟",
+      "transliteration": "Hal lazem al-bis kamamah?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-10T14:36:13.431081"
+    },
+    {
+      "english": "Is this route 24 hours?",
+      "arabic": "هل هذا الخط يعمل طوال اليوم؟",
+      "transliteration": "Hal hatha al-khaTT ya'mal tuwal al-yawm?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-10T14:36:13.431081"
+    },
+    {
+      "english": "Which platform is for southbound trains?",
+      "arabic": "أي منصة للقطارات المتجهة جنوبًا؟",
+      "transliteration": "Ayy manSa lil-qitaraat al-mutajihah janUban?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-10T14:36:13.431081"
+    },
+    {
+      "english": "How long is the walk from here?",
+      "arabic": "كم يستغرق المشي من هنا؟",
+      "transliteration": "Kam yastaghriq al-mashy min huna?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-10T14:36:13.431081"
+    },
+    {
+      "english": "I try street photography on weekends.",
+      "arabic": "أجرّب تصوير الشارع في عطلة نهاية الأسبوع،",
+      "transliteration": "ajarribu taswira ash-shāriʿ fī ʿaṭlat nihāyat al-ʾusbūʿ,",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-10T14:36:13.431081"
+    },
+    {
+      "english": "I brew herbal tea and read slowly.",
+      "arabic": "أحضّر شايًا عشبيًا وأقرأ بهدوء،",
+      "transliteration": "uḥaḍّir shayân ʿushbiyyan wa ʾaqraʾ bihudūʾ,",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-10T14:36:13.431081"
+    },
+    {
+      "english": "I join a casual run after work.",
+      "arabic": "أشارك في جري خفيف بعد العمل،",
+      "transliteration": "ushāriku fī jarī khafīf baʿda al-ʿamal,",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-10T14:36:13.431081"
+    },
+    {
+      "english": "Evenings are for baking cookies from scratch.",
+      "arabic": "المساء وقت لخبز بسكويت من الصفر،",
+      "transliteration": "al-masāʾ waqt likhabzi biskūit min aṣ-ṣifr,",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-10T14:36:13.431081"
+    },
+    {
+      "english": "I fix small household things for fun.",
+      "arabic": "أصلّح أشياء صغيرة في البيت لأستمتع،",
+      "transliteration": "uṣalliḥ ašyāʾ ṣaghīra fī al-bayt liʾastamtiʿ,",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-10T14:36:13.431081"
+    },
+    {
+      "english": "I practice Arabic while washing dishes.",
+      "arabic": "أتمرّن العربية وأنا أغسل الصحون،",
+      "transliteration": "ʾatamarّن al-ʿarabiyya wa anā ʾaghsil aṣ-ṣuḥūn,",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-10T14:36:13.431081"
+    },
+    {
+      "english": "I write short jokes in Arabic.",
+      "arabic": "أكتب نُكتًا قصيرة بالعربية،",
+      "transliteration": "aktubu nukat-an qiṣīra bil-ʿarabiyya,",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-10T14:36:13.431081"
+    },
+    {
+      "english": "Please, go at your pace with me.",
+      "arabic": "من فضلك، خُذ وقتك كما يناسبك.",
+      "transliteration": "Min faDlik, khudh WAQTak ka-mA yunasibuk.",
+      "category": "Kindness",
+      "generated_at": "2026-12-10T14:36:13.431081"
+    },
+    {
+      "english": "I noticed your stress, I’m here.",
+      "arabic": "لاحظت توترك، وأنا هنا معك.",
+      "transliteration": "LaaHadh-tu tuaRRuk, wa-ana hUna ma'ak.",
+      "category": "Kindness",
+      "generated_at": "2026-12-10T14:36:13.431081"
+    },
+    {
+      "english": "That sounds hard, you’re not alone.",
+      "arabic": "هذا صعب، لست وحدك.",
+      "transliteration": "Hatha Sa'b, lasta waHdak.",
+      "category": "Kindness",
+      "generated_at": "2026-12-10T14:36:13.431081"
+    },
+    {
+      "english": "Here, take this breath, then we talk.",
+      "arabic": "خذ نفسًا، ثم لنتكلم.",
+      "transliteration": "Khudh nafasan, thumma li-natakallam.",
+      "category": "Kindness",
+      "generated_at": "2026-12-10T14:36:13.431081"
+    },
+    {
+      "english": "I’ll handle it, you can relax now.",
+      "arabic": "سأتولى الأمر، وخُذ راحتك الآن.",
+      "transliteration": "Sa-atawwal al-amr, wa khudh raHa-tak al-AN.",
+      "category": "Kindness",
+      "generated_at": "2026-12-10T14:36:13.431081"
+    },
+    {
+      "english": "Would you like help without pressure?",
+      "arabic": "هل تحب المساعدة دون ضغط؟",
+      "transliteration": "Hal tuHib al-musaa'ada duuna DaghT?",
+      "category": "Kindness",
+      "generated_at": "2026-12-10T14:36:13.431081"
+    },
+    {
+      "english": "I value your effort, truly.",
+      "arabic": "أنا أقدّر مجهودك حقًا.",
+      "transliteration": "Ana aqdur mujhUdak HAqqan.",
+      "category": "Kindness",
+      "generated_at": "2026-12-10T14:36:13.431081"
+    },
+    {
+      "english": "Do you have rooms with a view?",
+      "arabic": "هل لديكم غرف بإطلالة؟",
+      "transliteration": "hal ladaykum ghurf BI-tilaLA?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-10T14:36:13.431081"
+    },
+    {
+      "english": "Is there a minibar in the room?",
+      "arabic": "هل يوجد ميني بار في الغرفة؟",
+      "transliteration": "hal yuوجad meNI baR fi al-ghurfah?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-10T14:36:13.431081"
+    },
+    {
+      "english": "Can I make a reservation by phone?",
+      "arabic": "هل يمكنني الحجز عبر الهاتف؟",
+      "transliteration": "hal yumkin-ni al-hijz A-BR al-hATIF?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-10T14:36:13.431081"
+    },
+    {
+      "english": "What is the Wi‑Fi for the lobby?",
+      "arabic": "ما اسم شبكة الواي فاي في بهو الفندق؟",
+      "transliteration": "ma ism SHabakat al-wai FAI fi bahw al-funduq?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-10T14:36:13.431081"
+    },
+    {
+      "english": "Can I pay cash or transfer?",
+      "arabic": "هل يمكن الدفع نقدًا أم تحويلًا؟",
+      "transliteration": "hal yumkin ad-daf' nqd-an am tahwIil-an?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-10T14:36:13.431081"
+    },
+    {
+      "english": "How do I get a room key?",
+      "arabic": "كيف أحصل على مفتاح الغرفة؟",
+      "transliteration": "kayfa aHsil 'ala muftAh al-ghurfah?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-10T14:36:13.431081"
+    },
+    {
+      "english": "Do you allow late-night arrivals?",
+      "arabic": "هل تسمحون بالوصول المتأخر ليلًا؟",
+      "transliteration": "hal tasmaHoon bil-wusOOL al-muTAKH-khir lailan?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-10T14:36:13.431081"
+    },
+    {
+      "english": "Do you have baklava without nuts?",
+      "arabic": "هل عندكم باكلافا بدون مكسرات؟",
+      "transliteration": "Hal ʿindakum baqlawa bi-dun makassat?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-10T14:36:13.431081"
+    },
+    {
+      "english": "I’d like a quick coffee refill.",
+      "arabic": "أريد تعبئة قهوتي بسرعة، من فضلك.",
+      "transliteration": "Ureedu taʿbiʾa qahwati bisurʿa, min faḍlik.",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-10T14:36:13.431081"
+    },
+    {
+      "english": "Can I get a turkey sandwich, please?",
+      "arabic": "هل يمكنني الحصول على ساندويتش ديك رومي؟",
+      "transliteration": "Hal yumkinuni al-huṣul ʿala sān-duxīsh dīk rūmī?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-10T14:36:13.431081"
+    },
+    {
+      "english": "What’s your cinnamon bread like today?",
+      "arabic": "كيف طعم خبز القرفة عندكم اليوم؟",
+      "transliteration": "Kayfa ṭaʿm khubz al-qirfa ʿindakum al-yawm?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-10T14:36:13.431081"
+    },
+    {
+      "english": "Is the loaf sliced fresh in-house?",
+      "arabic": "هل تُقطّعون الخبز شرائح لديكم داخل المخبز؟",
+      "transliteration": "Hal tuqattaʿūn al-khubz shirāʾi dākhil al-makhbaz?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-10T14:36:13.431081"
+    },
+    {
+      "english": "Do you have a vegan pastry here?",
+      "arabic": "هل عندكم معجنات نباتية؟",
+      "transliteration": "Hal ʿindakum muʿajjānāt nabātiyya?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-10T14:36:13.431081"
+    },
+    {
+      "english": "Can I try the chocolate croissant?",
+      "arabic": "هل أستطيع تذوق الكرواسون بالشكولاتة؟",
+      "transliteration": "Hal astatīʿ taẓawqu al-krarwā-sūn bi-shokulāṭa?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-10T14:36:13.431081"
     }
   ],
-  "last_updated": "2026-12-09T11:39:19.003991"
+  "last_updated": "2026-12-10T14:36:13.431081"
 }
