@@ -92663,7 +92663,399 @@
       "transliteration": "Hal astatīʿ taẓawqu al-krarwā-sūn bi-shokulāṭa?",
       "category": "Coffee Shop & Bakery",
       "generated_at": "2026-12-10T14:36:13.431081"
+    },
+    {
+      "english": "Want to meet for a sunset stroll?",
+      "arabic": "هل تلتقي للتمشية وقت الغروب؟",
+      "transliteration": "hal taltaqEe litamshiyah waqt al-ghuroob?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-11T15:21:21.786503"
+    },
+    {
+      "english": "I like how you listen to me.",
+      "arabic": "أعجبني كيف تستمع إليّ.",
+      "transliteration": "a'jubanee kayfa tastamiAA ilayya.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-11T15:21:21.786503"
+    },
+    {
+      "english": "Let’s talk, no distractions, just us.",
+      "arabic": "خلّينا نتكلم بدون تشتيت، بس إحنا.",
+      "transliteration": "khal-lEena nitakallam bidoon tashteet, bas ihna.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-11T15:21:21.786503"
+    },
+    {
+      "english": "Be honest, I’m a little smitten.",
+      "arabic": "بصراحة، أنا معجب بك شوي.",
+      "transliteration": "bisaaraH, ana muAAjib bika shiway.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-11T15:21:21.786503"
+    },
+    {
+      "english": "Do you want to watch the game together?",
+      "arabic": "هل تودّين مشاهدة المباراة معي؟",
+      "transliteration": "hal tooddeen mushahadat al-mubaraah maAAay?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-11T15:21:21.786503"
+    },
+    {
+      "english": "Can we share a slow dance later?",
+      "arabic": "هل نقدر نرقص ببطء بعدين؟",
+      "transliteration": "hal naqdar naqS su bibtio bAadeen?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-11T15:21:21.786503"
+    },
+    {
+      "english": "You feel safe to be around.",
+      "arabic": "وجودك يخلّيني أحس بالأمان.",
+      "transliteration": "wujoodak yukhallEenee aHS bil-aman.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-11T15:21:21.786503"
+    },
+    {
+      "english": "You make me feel understood.",
+      "arabic": "أنت تجعلني أشعر أنني مفهُوم.",
+      "transliteration": "anta tajʿaluni asʿur annani mufhUM.",
+      "category": "Friendship",
+      "generated_at": "2026-12-11T15:21:21.786503"
+    },
+    {
+      "english": "We share laughs, even over nothing.",
+      "arabic": "نضحك سوا، حتى لو ما في سبب.",
+      "transliteration": "nadhCHAK SUWA, hatTA law ma fi SABAB.",
+      "category": "Friendship",
+      "generated_at": "2026-12-11T15:21:21.786503"
+    },
+    {
+      "english": "Thanks for being my safe place.",
+      "arabic": "شكرًا لأنك مكان آمن لي.",
+      "transliteration": "shukran li'annaKa MAkAn AMIN li.",
+      "category": "Friendship",
+      "generated_at": "2026-12-11T15:21:21.786503"
+    },
+    {
+      "english": "You show up, no questions asked.",
+      "arabic": "تجي معي بدون أسئلة.",
+      "transliteration": "taji maʿiya bidoon ASʾila.",
+      "category": "Friendship",
+      "generated_at": "2026-12-11T15:21:21.786503"
+    },
+    {
+      "english": "I trust you with my plans.",
+      "arabic": "أثق فيك بخططِي.",
+      "transliteration": "athiqu fIka بِkhUTTI.",
+      "category": "Friendship",
+      "generated_at": "2026-12-11T15:21:21.786503"
+    },
+    {
+      "english": "You calm me down fast.",
+      "arabic": "تُهَدِّئني بسرعة.",
+      "transliteration": "tuhaddii'nI biSURʿa.",
+      "category": "Friendship",
+      "generated_at": "2026-12-11T15:21:21.786503"
+    },
+    {
+      "english": "You bring the good energy.",
+      "arabic": "تحمل طاقة جميلة معك.",
+      "transliteration": "tahmilu thaQAT jimIla maʿaka.",
+      "category": "Friendship",
+      "generated_at": "2026-12-11T15:21:21.786503"
+    },
+    {
+      "english": "How do I use the leg press?",
+      "arabic": "كيف أستخدم جهاز ضغط الرجلين؟",
+      "transliteration": "Kayfa aستخدم jihaz d'hgti r-rijlayn?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-11T15:21:21.786503"
+    },
+    {
+      "english": "Is this resistance too heavy?",
+      "arabic": "هل هذا المقاومة ثقيلة جدًا؟",
+      "transliteration": "Hal hadhihi al-muqawama thaqeela jiddan?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-11T15:21:21.786503"
+    },
+    {
+      "english": "Can you spot me on bench?",
+      "arabic": "هل يمكنك أن تراقبني في تمرين البنش؟",
+      "transliteration": "Hal yumkinuka an taraqibni fi tamrin al-bench?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-11T15:21:21.786503"
+    },
+    {
+      "english": "I need help with my form, please.",
+      "arabic": "أحتاج مساعدة في ضبط الأداء، من فضلك.",
+      "transliteration": "Ahtaj musaa'da fi dabt al-a'da', min fadlak.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-11T15:21:21.786503"
+    },
+    {
+      "english": "What’s the best machine for posture?",
+      "arabic": "ما أفضل جهاز لتحسين الوضعية؟",
+      "transliteration": "Ma afdal jihaz li-tahseen al-wad'iyya?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-11T15:21:21.786503"
+    },
+    {
+      "english": "Where can I find a mat to stretch?",
+      "arabic": "أين أجد سجادة للتمدد؟",
+      "transliteration": "Ayna ajid sijjada li-t-tamaddud?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-11T15:21:21.786503"
+    },
+    {
+      "english": "I’m short on time, quick workout?",
+      "arabic": "عندي وقت قليل، ممكن تمرين سريع؟",
+      "transliteration": "Indi waqt qaleel, mumkin tamrin saree'?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-11T15:21:21.786503"
+    },
+    {
+      "english": "My purpose guides my decisions today",
+      "arabic": "هَدَفي يُوجِّه قراراتي اليوم",
+      "transliteration": "hadafi YU wajihu qararati al-yawm",
+      "category": "Purpose",
+      "generated_at": "2026-12-11T15:21:21.786503"
+    },
+    {
+      "english": "I move toward what matters most",
+      "arabic": "أتحرّك نحو ما يهمّني أكثر شيء",
+      "transliteration": "ataHARRAKU naHwa ma yamassuni AKthar shay'",
+      "category": "Purpose",
+      "generated_at": "2026-12-11T15:21:21.786503"
+    },
+    {
+      "english": "Let purpose lead my morning",
+      "arabic": "خلّي الهَدَف يقود صباحي",
+      "transliteration": "khallī al-hadaf Yaqūdu saHāhِي",
+      "category": "Purpose",
+      "generated_at": "2026-12-11T15:21:21.786503"
+    },
+    {
+      "english": "I choose the task that serves",
+      "arabic": "أختار المهمة التي تَخدم الهدف",
+      "transliteration": "akhTARU al-muhimmah allati takhdimu al-hadaf",
+      "category": "Purpose",
+      "generated_at": "2026-12-11T15:21:21.786503"
+    },
+    {
+      "english": "I make room for my true aim",
+      "arabic": "أُفسح مساحة لهَدَفي الحقيقي",
+      "transliteration": "u-fsiH masaHatan li-hadafi al-haqiqi",
+      "category": "Purpose",
+      "generated_at": "2026-12-11T15:21:21.786503"
+    },
+    {
+      "english": "My purpose says, begin even slowly",
+      "arabic": "هَدَفي يقول لي ابدَأ حتى لو ببطء",
+      "transliteration": "hadafi YAqūlu li abda' hatta law bi-but'",
+      "category": "Purpose",
+      "generated_at": "2026-12-11T15:21:21.786503"
+    },
+    {
+      "english": "Today I honor my direction",
+      "arabic": "اليوم أُكرِم اتجاهي",
+      "transliteration": "alyawm u-krim ij-tihādi",
+      "category": "Purpose",
+      "generated_at": "2026-12-11T15:21:21.786503"
+    },
+    {
+      "english": "Say sorry, I can forgive.",
+      "arabic": "قُل آسف، وسأغفر لك.",
+      "transliteration": "QUL āSIF, wa sa'ughfir la-ka.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-11T15:21:21.786503"
+    },
+    {
+      "english": "I forgive, and I ask for healing.",
+      "arabic": "أغفر لك، وأطلب شفاءً.",
+      "transliteration": "UGHFIR LA-KA, wa atalab shifā'an.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-11T15:21:21.786503"
+    },
+    {
+      "english": "Let mercy speak before my words.",
+      "arabic": "خلِّ الرحمة تتكلم قبل كلماتي.",
+      "transliteration": "KHALِّ ar-raHMA ta-taKallam qabla kalimāti.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-11T15:21:21.786503"
+    },
+    {
+      "english": "We can reset, no blame today.",
+      "arabic": "يمكننا أن نبدأ من جديد، بلا لوم اليوم.",
+      "transliteration": "YUMKINNA an nabda min jadīd, bi-la lūm al-yawm.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-11T15:21:21.786503"
+    },
+    {
+      "english": "I forgive, but I need time.",
+      "arabic": "أغفر لك، لكني أحتاج وقتًا.",
+      "transliteration": "UGHFIR LA-KA, LAKINNI aHtaaj waqtan.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-11T15:21:21.786503"
+    },
+    {
+      "english": "Turn resentment into prayers for us.",
+      "arabic": "حوِّل الحقد إلى دعاء لنا.",
+      "transliteration": "Hawِّil al-Hiqd ilā du'ā' lanā.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-11T15:21:21.786503"
+    },
+    {
+      "english": "I forgive, even when trust is slow.",
+      "arabic": "أغفر، حتى لو كانت الثقة بطيئة.",
+      "transliteration": "UGHFIR, hatta law kānat ath-thiqa baTi'īya.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-11T15:21:21.786503"
+    },
+    {
+      "english": "I can begin messy and still win.",
+      "arabic": "أقدر أبدأ وأنا غير مرتب، ومع ذلك أنجح.",
+      "transliteration": "aqdar abda wa ana ghayr murattab, wa ma'a dhalika anjaH.",
+      "category": "Confidence",
+      "generated_at": "2026-12-11T15:21:21.786503"
+    },
+    {
+      "english": "I deserve space to speak up.",
+      "arabic": "أستحق مساحة لأتكلم بصراحة.",
+      "transliteration": "aستahiq masaHaa li-atakallam bi saraaH.",
+      "category": "Confidence",
+      "generated_at": "2026-12-11T15:21:21.786503"
+    },
+    {
+      "english": "My yes is intentional, not automatic.",
+      "arabic": "نعمِي قرارٌ واعٍ، لا تلقائي.",
+      "transliteration": "na'ami qarar wa'i, la talaqqi.",
+      "category": "Confidence",
+      "generated_at": "2026-12-11T15:21:21.786503"
+    },
+    {
+      "english": "I’ll ask for help without fear.",
+      "arabic": "سأطلب المساعدة دون خوف.",
+      "transliteration": "sa atalab al-musa'ada dun khawf.",
+      "category": "Confidence",
+      "generated_at": "2026-12-11T15:21:21.786503"
+    },
+    {
+      "english": "I trust my preparation, even quietly.",
+      "arabic": "أثق بتحضيري حتى لو كان بهدوء.",
+      "transliteration": "aTHaqu bi taHَDīrī hatta law kana bi hudu'oon.",
+      "category": "Confidence",
+      "generated_at": "2026-12-11T15:21:21.786503"
+    },
+    {
+      "english": "I make room for my own needs.",
+      "arabic": "أُخصص وقتًا لاحتياجاتي أنا.",
+      "transliteration": "uKHASSiS waqtan li-iHtijaajati ana.",
+      "category": "Confidence",
+      "generated_at": "2026-12-11T15:21:21.786503"
+    },
+    {
+      "english": "I can change my mind calmly.",
+      "arabic": "أستطيع أن أغيّر رأيي بهدوء.",
+      "transliteration": "astatee' an ughayyir ra'yi bi hudu'oon.",
+      "category": "Confidence",
+      "generated_at": "2026-12-11T15:21:21.786503"
+    },
+    {
+      "english": "Begin with one deep, honest breath",
+      "arabic": "ابدأ بشهيق عميق وصادق واحد",
+      "transliteration": "IbdAʾ bi-shahiq ʿamiq wa-Sadiq wAHD",
+      "category": "Positive Life",
+      "generated_at": "2026-12-11T15:21:21.786503"
+    },
+    {
+      "english": "Choose progress over perfect, today",
+      "arabic": "اختر التقدّم على الكمال، اليوم",
+      "transliteration": "IkhtAr at-taqaddum ʿalA al-kamAl, alyawm",
+      "category": "Positive Life",
+      "generated_at": "2026-12-11T15:21:21.786503"
+    },
+    {
+      "english": "Let your body feel safe first",
+      "arabic": "دع جسدك يشعر بالأمان أولاً",
+      "transliteration": "Daʿ jasadak yu-shʿiru bil-amAn 'awwalA",
+      "category": "Positive Life",
+      "generated_at": "2026-12-11T15:21:21.786503"
+    },
+    {
+      "english": "Speak kindly, especially when you mess up",
+      "arabic": "تكلّم بلطف، حتى عندما تخطئ",
+      "transliteration": "Taqallam bil-lUṭf, ḥattA ʿindamA takhṭiʾ",
+      "category": "Positive Life",
+      "generated_at": "2026-12-11T15:21:21.786503"
+    },
+    {
+      "english": "Unfold your day, not all at once",
+      "arabic": "افتح يومك بالتدريج، لا مرة واحدة",
+      "transliteration": "If'taḥ yawmaka bit-tadrIj, lA marra wAHDa",
+      "category": "Positive Life",
+      "generated_at": "2026-12-11T15:21:21.786503"
+    },
+    {
+      "english": "Trade worry for a next small action",
+      "arabic": "بدّل القلق بخطوة صغيرة قادمة",
+      "transliteration": "Badil al-qalq bil-khaṭwa ṣaghIra qAdima",
+      "category": "Positive Life",
+      "generated_at": "2026-12-11T15:21:21.786503"
+    },
+    {
+      "english": "Notice beauty, it’s everywhere around you",
+      "arabic": "لاحظ الجمال، إنه موجود حولك دائماً",
+      "transliteration": "Ilaḥiẓ al-jamAl, innahu mawjuud ḥawlak dAʾiman",
+      "category": "Positive Life",
+      "generated_at": "2026-12-11T15:21:21.786503"
+    },
+    {
+      "english": "I need to change our call time",
+      "arabic": "أحتاج لتغيير وقت مكالمتنا، من فضلك",
+      "transliteration": "Ahtaj litaGyeer waQt makalmatina, min faDlik",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-11T15:21:21.786503"
+    },
+    {
+      "english": "Can you call me after 6?",
+      "arabic": "هل يمكنك أن تتصل بي بعد السادسة؟",
+      "transliteration": "Hal yumkinuka an tataSil bi ba'da as-saadisa?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-11T15:21:21.786503"
+    },
+    {
+      "english": "This is urgent, call me now",
+      "arabic": "هذا أمر عاجل، اتصل بي الآن",
+      "transliteration": "Hatha amr 'aajil, itSil bi al-AN",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-11T15:21:21.786503"
+    },
+    {
+      "english": "Please leave a quick voicemail",
+      "arabic": "من فضلك اترك رسالة صوتية سريعة",
+      "transliteration": "Min faDlik i'turk risaala sawtiyya saree'a",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-11T15:21:21.786503"
+    },
+    {
+      "english": "I just texted you, please check",
+      "arabic": "أنا أرسلت لك رسالة الآن، من فضلك راجعها",
+      "transliteration": "Ana arSalt laka risala al-AN, min faDlik raaji'aha",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-11T15:21:21.786503"
+    },
+    {
+      "english": "What is the best number to reach you?",
+      "arabic": "ما أفضل رقم للتواصل معك؟",
+      "transliteration": "Ma afDalu raqm lit-tawaSul ma'ak?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-11T15:21:21.786503"
+    },
+    {
+      "english": "Sorry, I missed the call again",
+      "arabic": "آسف، فاتتني المكالمة مرة أخرى",
+      "transliteration": "Aasif, faatatni al-makaLama marra ukhra",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-11T15:21:21.786503"
     }
   ],
-  "last_updated": "2026-12-10T14:36:13.431081"
+  "last_updated": "2026-12-11T15:21:21.786503"
 }
