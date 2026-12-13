@@ -93447,7 +93447,399 @@
       "transliteration": "Hawwil AS’ILATK ILA HIMMAS BIL-‘ARABIYYA.",
       "category": "Motivation",
       "generated_at": "2026-12-12T14:55:49.128959"
+    },
+    {
+      "english": "I can wait without hardening.",
+      "arabic": "أستطيع أن أنتظر دون أن أقسو.",
+      "transliteration": "astatīʿ an antazirdūn an aqsiū.",
+      "category": "Patience",
+      "generated_at": "2026-12-13T13:36:32.743612"
+    },
+    {
+      "english": "I wait, then try again calmly.",
+      "arabic": "أنتظر، ثم أحاول مرة أخرى بهدوء.",
+      "transliteration": "antazir, thumma aḥāwilu marra ukhrā bihudūʾ.",
+      "category": "Patience",
+      "generated_at": "2026-12-13T13:36:32.743612"
+    },
+    {
+      "english": "Slow is still progress for me.",
+      "arabic": "البطء بالنسبة لي تقدّم أيضًا.",
+      "transliteration": "albuṭʾ li nafsī taqaddum ayḍan.",
+      "category": "Patience",
+      "generated_at": "2026-12-13T13:36:32.743612"
+    },
+    {
+      "english": "I’ll keep going at a steady pace.",
+      "arabic": "سأكمل، لكن بإيقاع ثابت.",
+      "transliteration": "sa akmil, lākin bi'iqāʿ thābit.",
+      "category": "Patience",
+      "generated_at": "2026-12-13T13:36:32.743612"
+    },
+    {
+      "english": "Let it unfold, I won’t force it.",
+      "arabic": "اتركه ينكشف، لن أفرضه.",
+      "transliteration": "otrukhu yankashif, lan afriḍu-h.",
+      "category": "Patience",
+      "generated_at": "2026-12-13T13:36:32.743612"
+    },
+    {
+      "english": "I can handle delays with a smile.",
+      "arabic": "أستطيع أن أتحمّل التأخير بابتسامة.",
+      "transliteration": "astatīʿ an aḥtamil at-taʾkhīr biابتسāma.",
+      "category": "Patience",
+      "generated_at": "2026-12-13T13:36:32.743612"
+    },
+    {
+      "english": "I pause to choose my next step.",
+      "arabic": "أقف لحظة لأختار خطوتي التالية.",
+      "transliteration": "aqifu laḥẓa li aḫtār khaṭwatī at-tāliyya.",
+      "category": "Patience",
+      "generated_at": "2026-12-13T13:36:32.743612"
+    },
+    {
+      "english": "I feel my feet on the floor.",
+      "arabic": "أحسّ قدميّ على الأرض.",
+      "transliteration": "aHS si qadamayya 'ala al-ARD",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-13T13:36:32.743612"
+    },
+    {
+      "english": "I stop, notice, then choose kindly.",
+      "arabic": "أتوقّف، ألاحظ، ثم أختار بلطف.",
+      "transliteration": "atَوَقّaf, u'laH, thumma aKH tar bil LUf",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-13T13:36:32.743612"
+    },
+    {
+      "english": "I watch my thoughts without grabbing them.",
+      "arabic": "أراقب أفكاري بلا أن أتشبّث بها.",
+      "transliteration": "aRAqib aFkaRI bila an atashabath biha",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-13T13:36:32.743612"
+    },
+    {
+      "english": "My inner weather can change, and so can I.",
+      "arabic": "الطقس الداخلي يتغيّر، وأنا أيضًا.",
+      "transliteration": "at-taQS ad-daKH li yatagayy ar, wa anA 'aydan",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-13T13:36:32.743612"
+    },
+    {
+      "english": "I soften my gaze, not my standards.",
+      "arabic": "أُرخي نظري، لا أُرخِ معاييري.",
+      "transliteration": "urKhi nazari, la urKHi ma'ayEEri",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-13T13:36:32.743612"
+    },
+    {
+      "english": "Before I speak, I check my body.",
+      "arabic": "قبل أن أتكلّم، أراجع جسدي.",
+      "transliteration": "qabla an atakallam, 'uRAji jasadi",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-13T13:36:32.743612"
+    },
+    {
+      "english": "I let the moment be real, right now.",
+      "arabic": "أدع اللحظة تكون حقيقية الآن.",
+      "transliteration": "aD' ud-DakH laHza takUn HaQEEqiyya al-AN",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-13T13:36:32.743612"
+    },
+    {
+      "english": "Name the thought, then move on",
+      "arabic": "سَمِّ الفكرة ثم امضِ للأمام",
+      "transliteration": "Sammِ AL-fikra thumma امضِ lil-amام",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-13T13:36:32.743612"
+    },
+    {
+      "english": "Today, I do the hard thing first",
+      "arabic": "اليوم أفعل الشيء الصعب أولاً",
+      "transliteration": "AL-yawm afAAlu ash-shay’a as-saAAb awwalاً",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-13T13:36:32.743612"
+    },
+    {
+      "english": "I practice gratitude, even on rough days",
+      "arabic": "أمارس الامتنان حتى في الأيام الصعبة",
+      "transliteration": "UمارIS AL-ِimTINAN hatta fi al-ayyām as-saAAba",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-13T13:36:32.743612"
+    },
+    {
+      "english": "Small habits, big change, start now",
+      "arabic": "عادات صغيرة، تغيير كبير، ابدأ الآن",
+      "transliteration": "AAaادات sِaghīra, taghyīr kabīr, uBDa’ al-aan",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-13T13:36:32.743612"
+    },
+    {
+      "english": "When I slip, I restart gently",
+      "arabic": "عندما أتعثّر أرجع من جديد بلطف",
+      "transliteration": "AAindama aтaAAaththar arjiAA min jadīd bil-lutf",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-13T13:36:32.743612"
+    },
+    {
+      "english": "I write my goals, I keep moving",
+      "arabic": "أكتب أهدافي، وأواصل الحركة",
+      "transliteration": "AKtubu ahdāfī, wa Uwasِil al-haraka",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-13T13:36:32.743612"
+    },
+    {
+      "english": "I let silence teach me patience",
+      "arabic": "أترك الصمت يعلمُني الصبر",
+      "transliteration": "Uатruk as-samt yu‘allimunī as-sabr",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-13T13:36:32.743612"
+    },
+    {
+      "english": "I need it signed by 5",
+      "arabic": "أحتاجه موقّعًا قبل الخامسة",
+      "transliteration": "AHTAJEHU MOWAQAAAN QABLA ALKHAMISA",
+      "category": "Work & Office",
+      "generated_at": "2026-12-13T13:36:32.743612"
+    },
+    {
+      "english": "Can you resend the invite link?",
+      "arabic": "هل يمكنك إعادة إرسال رابط الدعوة؟",
+      "transliteration": "HAL YUMKINUK EEAAADA ERSAL RABAT ADDAWA",
+      "category": "Work & Office",
+      "generated_at": "2026-12-13T13:36:32.743612"
+    },
+    {
+      "english": "Let’s schedule a 15-minute check-in",
+      "arabic": "لنرتّب اجتماع متابعة لمدة خمس عشرة دقيقة",
+      "transliteration": "LI NARATTIB IJTIMA MA TABAA LAMADDA KHAMSASHAR D QIQA",
+      "category": "Work & Office",
+      "generated_at": "2026-12-13T13:36:32.743612"
+    },
+    {
+      "english": "I’m printing two copies for each",
+      "arabic": "سأطبع نسختين لكل شخص",
+      "transliteration": "SA-ATBAA NASKHATAYN LIKUL SHAKHS",
+      "category": "Work & Office",
+      "generated_at": "2026-12-13T13:36:32.743612"
+    },
+    {
+      "english": "Where can I get office supplies?",
+      "arabic": "أين أستطيع الحصول على لوازم المكتب؟",
+      "transliteration": "AYNA ASTATYEE ALHUSOOL ELA LAWAZIM ALMAKTAB",
+      "category": "Work & Office",
+      "generated_at": "2026-12-13T13:36:32.743612"
+    },
+    {
+      "english": "Please add me to the distribution",
+      "arabic": "من فضلك أضفني إلى قائمة التوزيع",
+      "transliteration": "MIN FADLIK ADDIFNI ILA QAIMAT ALTAWZI E",
+      "category": "Work & Office",
+      "generated_at": "2026-12-13T13:36:32.743612"
+    },
+    {
+      "english": "I’ll review this before the standup",
+      "arabic": "سأراجع هذا قبل الاجتماع اليومي",
+      "transliteration": "SA-ARAJEH HADHA QABLA AL-IJTIMA ALYAWMI",
+      "category": "Work & Office",
+      "generated_at": "2026-12-13T13:36:32.743612"
+    },
+    {
+      "english": "Listen first, then speak your truth.",
+      "arabic": "اسمع أولًا ثم قل حقيقتك.",
+      "transliteration": "Isma' awwalan thumma qul haqīqatak.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-13T13:36:32.743612"
+    },
+    {
+      "english": "Before judging, ask what happened.",
+      "arabic": "قبل أن تحكم، اسأل ماذا حدث.",
+      "transliteration": "Qabla an tahkum, is'al mādha hadatha.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-13T13:36:32.743612"
+    },
+    {
+      "english": "Choose respect, even in disagreement.",
+      "arabic": "اختر الاحترام حتى عند الاختلاف.",
+      "transliteration": "Ikhtar al-iḥtirām ḥattā 'inda al-ikhtilāf.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-13T13:36:32.743612"
+    },
+    {
+      "english": "Be firm, but keep your heart soft.",
+      "arabic": "كن حازمًا، وقلبك لَيِّن.",
+      "transliteration": "Kُن ḥāzimān, wa qalbak layyin.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-13T13:36:32.743612"
+    },
+    {
+      "english": "Patience is strength, not delay.",
+      "arabic": "الصبر قوة، ليس تأخيرًا.",
+      "transliteration": "Aṣ-ṣabr quwwa, laysa ta'khīrān.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-13T13:36:32.743612"
+    },
+    {
+      "english": "Let facts lead, feelings follow.",
+      "arabic": "اترك الحقائق تقود، والمشاعر تتبع.",
+      "transliteration": "Atruk al-ḥaqā'iq taqūdu, wa al-mashā'ir tatba'.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-13T13:36:32.743612"
+    },
+    {
+      "english": "You grow by asking, not guessing.",
+      "arabic": "تنمو بالسؤال لا بالتخمين.",
+      "transliteration": "Tanaamū bil-su'āl lā bit-takhmīn.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-13T13:36:32.743612"
+    },
+    {
+      "english": "Shift gears, not your values.",
+      "arabic": "غي ر الترس لا قيمك.",
+      "transliteration": "GAY-yir a-t-tirs la QIYAM-ka.",
+      "category": "Balance",
+      "generated_at": "2026-12-13T13:36:32.743612"
+    },
+    {
+      "english": "Keep your heart steady in chaos.",
+      "arabic": "ثب ت قلبك في فوضى اليوم.",
+      "transliteration": "THAB-bit QALb-ka fi FAWDHA yaWm.",
+      "category": "Balance",
+      "generated_at": "2026-12-13T13:36:32.743612"
+    },
+    {
+      "english": "Aim for calm, not perfection.",
+      "arabic": "اطلب الهدوء لا الكمال.",
+      "transliteration": "iT-lub a-l-huDOO’a la-l-KA-māl.",
+      "category": "Balance",
+      "generated_at": "2026-12-13T13:36:32.743612"
+    },
+    {
+      "english": "Let the task breathe, too.",
+      "arabic": "دع المهمة تتنفس هي أيضًا.",
+      "transliteration": "Dَع al-MUM-nah taT-naFAS HIY-a iAydan.",
+      "category": "Balance",
+      "generated_at": "2026-12-13T13:36:32.743612"
+    },
+    {
+      "english": "Do one thing, then reassess.",
+      "arabic": "اعمل شيئًا واحدًا ثم أعد التقييم.",
+      "transliteration": "iA-mil SHAY-an waHID-an THUM aA-iD at-taqYIM.",
+      "category": "Balance",
+      "generated_at": "2026-12-13T13:36:32.743612"
+    },
+    {
+      "english": "Balance your ambition with kindness.",
+      "arabic": "وازِن طموحك باللطف.",
+      "transliteration": "WA-ZIN TUMooH-ka bi-l-LuTF.",
+      "category": "Balance",
+      "generated_at": "2026-12-13T13:36:32.743612"
+    },
+    {
+      "english": "Choose support that feels safe.",
+      "arabic": "اختَر الدعم الذي يطمئن.",
+      "transliteration": "ikHTAR a-d-daʻm a-l-laDHi yaT-miNN.",
+      "category": "Balance",
+      "generated_at": "2026-12-13T13:36:32.743612"
+    },
+    {
+      "english": "I study in small bursts, not forever",
+      "arabic": "أتعلّم على دفعات صغيرة لا للأبد",
+      "transliteration": "a taʿallam ʿala dafʿat ṣaghira la li-l-abad",
+      "category": "Growth",
+      "generated_at": "2026-12-13T13:36:32.743612"
+    },
+    {
+      "english": "I return to Arabic even tired",
+      "arabic": "أعود إلى العربية حتى لو كنت تعبان",
+      "transliteration": "aʿud ila al-ʿarabiyya hatta law kunt taʿban",
+      "category": "Growth",
+      "generated_at": "2026-12-13T13:36:32.743612"
+    },
+    {
+      "english": "Today I practice listening without fixing",
+      "arabic": "اليوم أتمرّن الاستماع بدون تصحيح",
+      "transliteration": "al-yawm atamarran al-istimaʿ bidun taṣḥiḥ",
+      "category": "Growth",
+      "generated_at": "2026-12-13T13:36:32.743612"
+    },
+    {
+      "english": "I repeat the sentence, out loud",
+      "arabic": "أعيد الجملة بصوت عالٍ",
+      "transliteration": "aʿid al-jumlah bi-ṣawt ʿali",
+      "category": "Growth",
+      "generated_at": "2026-12-13T13:36:32.743612"
+    },
+    {
+      "english": "I learn from one mistake today",
+      "arabic": "أتعلّم من خطأ واحد اليوم",
+      "transliteration": "ataʿallam min khaṭaʾ waḥid al-yawm",
+      "category": "Growth",
+      "generated_at": "2026-12-13T13:36:32.743612"
+    },
+    {
+      "english": "I make time, even between tasks",
+      "arabic": "أصنع وقتا حتى بين المهام",
+      "transliteration": "aṣnaʿ waqtan hatta bayna al-maham",
+      "category": "Growth",
+      "generated_at": "2026-12-13T13:36:32.743612"
+    },
+    {
+      "english": "I ask, then I rewrite the answer",
+      "arabic": "أسأل، ثم أعيد كتابة الجواب",
+      "transliteration": "asʾal, thumma aʿiḍ kِtābat al-jawāb",
+      "category": "Growth",
+      "generated_at": "2026-12-13T13:36:32.743612"
+    },
+    {
+      "english": "Peace starts with my next breath",
+      "arabic": "يبدأ السلام مع نفسِي القادم",
+      "transliteration": "yabda’u al-salām ma‘a nafasī al-qādim",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-13T13:36:32.743612"
+    },
+    {
+      "english": "I return to the present, softly",
+      "arabic": "أعود للحاضر بهدوء",
+      "transliteration": "a‘ūdu lil-ḥādir bihudū’",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-13T13:36:32.743612"
+    },
+    {
+      "english": "I let my heart unclench",
+      "arabic": "أُرخِي قلبي قليلًا",
+      "transliteration": "u’rīḵī qalbī qalīlan",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-13T13:36:32.743612"
+    },
+    {
+      "english": "I forgive myself for being human",
+      "arabic": "أسامح نفسي لأني بشر",
+      "transliteration": "usāmiḥ nafsī li’annī bashar",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-13T13:36:32.743612"
+    },
+    {
+      "english": "My mind, you can rest now",
+      "arabic": "عقلي، يمكنك أن ترتاح الآن",
+      "transliteration": "‘aqlī, yumkinuka an tartāḥ al-ān",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-13T13:36:32.743612"
+    },
+    {
+      "english": "I choose calm over reacting",
+      "arabic": "أختار الهدوء بدلًا من ردة الفعل",
+      "transliteration": "ukhtār al-hudū’a bidalan min raddat al-fi‘l",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-13T13:36:32.743612"
+    },
+    {
+      "english": "Let tension melt out, slowly",
+      "arabic": "تَذوبُ التوترات منّي ببطء",
+      "transliteration": "tadhūbu at-tawatturāt minnī bi-buṭ’",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-13T13:36:32.743612"
     }
   ],
-  "last_updated": "2026-12-12T14:55:49.128959"
+  "last_updated": "2026-12-13T13:36:32.743612"
 }
