@@ -1127,7 +1127,39 @@
     {
       "category": "Doctor & Pharmacy",
       "date": "2026-12-15"
+    },
+    {
+      "category": "Celebrations & Parties",
+      "date": "2026-12-16"
+    },
+    {
+      "category": "Inspiration",
+      "date": "2026-12-16"
+    },
+    {
+      "category": "Emergency & Health",
+      "date": "2026-12-16"
+    },
+    {
+      "category": "Coffee Shop & Bakery",
+      "date": "2026-12-16"
+    },
+    {
+      "category": "Asking for Directions",
+      "date": "2026-12-16"
+    },
+    {
+      "category": "Joy",
+      "date": "2026-12-16"
+    },
+    {
+      "category": "Kindness",
+      "date": "2026-12-16"
+    },
+    {
+      "category": "Public Transportation",
+      "date": "2026-12-16"
     }
   ],
-  "last_updated": "2026-12-15T19:40:38.883147"
+  "last_updated": "2026-12-16T11:49:45.391842"
 }
