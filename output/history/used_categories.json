@@ -1287,7 +1287,39 @@
     {
       "category": "Daily Routine",
       "date": "2026-12-19"
+    },
+    {
+      "category": "Shopping & Prices",
+      "date": "2026-12-20"
+    },
+    {
+      "category": "Making Plans",
+      "date": "2026-12-20"
+    },
+    {
+      "category": "Feelings & Emotions",
+      "date": "2026-12-20"
+    },
+    {
+      "category": "Weather & Small Talk",
+      "date": "2026-12-20"
+    },
+    {
+      "category": "Travel & Airport",
+      "date": "2026-12-20"
+    },
+    {
+      "category": "Doctor & Pharmacy",
+      "date": "2026-12-20"
+    },
+    {
+      "category": "Strength",
+      "date": "2026-12-20"
+    },
+    {
+      "category": "Family & Home",
+      "date": "2026-12-20"
     }
   ],
-  "last_updated": "2026-12-19T05:26:01.008818"
+  "last_updated": "2026-12-20T05:16:25.847801"
 }
