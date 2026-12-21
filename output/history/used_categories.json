@@ -1319,7 +1319,39 @@
     {
       "category": "Family & Home",
       "date": "2026-12-20"
+    },
+    {
+      "category": "Perseverance",
+      "date": "2026-12-21"
+    },
+    {
+      "category": "Hope",
+      "date": "2026-12-21"
+    },
+    {
+      "category": "Emergency & Health",
+      "date": "2026-12-21"
+    },
+    {
+      "category": "Inspiration",
+      "date": "2026-12-21"
+    },
+    {
+      "category": "Public Transportation",
+      "date": "2026-12-21"
+    },
+    {
+      "category": "Celebrations & Parties",
+      "date": "2026-12-21"
+    },
+    {
+      "category": "Asking for Directions",
+      "date": "2026-12-21"
+    },
+    {
+      "category": "Coffee Shop & Bakery",
+      "date": "2026-12-21"
     }
   ],
-  "last_updated": "2026-12-20T05:16:25.847801"
+  "last_updated": "2026-12-21T05:52:59.143663"
 }
