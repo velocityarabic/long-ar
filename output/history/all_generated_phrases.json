@@ -97367,7 +97367,399 @@
       "transliteration": "Hal tuqaddimūn shāy tashāy am khalṭat qahwa?",
       "category": "Coffee Shop & Bakery",
       "generated_at": "2026-12-21T05:52:59.082685"
+    },
+    {
+      "english": "I’ll wait, take your time.",
+      "arabic": "سأنتظِر، خُذ وقتك.",
+      "transliteration": "Sa-antazir, Khud waqtak.",
+      "category": "Kindness",
+      "generated_at": "2026-12-22T06:51:15.772518"
+    },
+    {
+      "english": "You don’t have to rush with me.",
+      "arabic": "لا تحتاج أن تتعجّل معي.",
+      "transliteration": "La tahtaj an tata‘ajjil ma‘a.",
+      "category": "Kindness",
+      "generated_at": "2026-12-22T06:51:15.772518"
+    },
+    {
+      "english": "I believe you, seriously.",
+      "arabic": "أنا أصدّقك، بجدّية.",
+      "transliteration": "Ana usaddiquk, bi-jiddiyya.",
+      "category": "Kindness",
+      "generated_at": "2026-12-22T06:51:15.772518"
+    },
+    {
+      "english": "Your feelings make sense to me.",
+      "arabic": "مشاعرك لها معنى بالنسبة لي.",
+      "transliteration": "Mashaa‘iruka laha ma‘na bi-nisba li.",
+      "category": "Kindness",
+      "generated_at": "2026-12-22T06:51:15.772518"
+    },
+    {
+      "english": "Let’s fix this together, calmly.",
+      "arabic": "لنُصلِح هذا معًا بهدوء.",
+      "transliteration": "Lanuslih hadha ma‘an bi-hudoo‘.",
+      "category": "Kindness",
+      "generated_at": "2026-12-22T06:51:15.772518"
+    },
+    {
+      "english": "I’ve got your back, always.",
+      "arabic": "أنا معك، دايمًا.",
+      "transliteration": "Ana ma‘ak, dayman.",
+      "category": "Kindness",
+      "generated_at": "2026-12-22T06:51:15.772518"
+    },
+    {
+      "english": "That was kind, thank you.",
+      "arabic": "هذا كان لطيفًا، شكرًا لك.",
+      "transliteration": "Hatha kana latifan, shukran lak.",
+      "category": "Kindness",
+      "generated_at": "2026-12-22T06:51:15.772518"
+    },
+    {
+      "english": "Joy is lighting up my day.",
+      "arabic": "الفرح يضيء يومي من الداخل.",
+      "transliteration": "al-farH yuDi'u yawmi min al-dāKHIL.",
+      "category": "Joy",
+      "generated_at": "2026-12-22T06:51:15.772518"
+    },
+    {
+      "english": "I feel genuinely happy, no reason.",
+      "arabic": "أشعر بسعادة حقيقية، حتى بدون سبب.",
+      "transliteration": "ash'uru bi-sa'ādatin HaQīqiyyah, HaTTA bidūn sabab.",
+      "category": "Joy",
+      "generated_at": "2026-12-22T06:51:15.772518"
+    },
+    {
+      "english": "Everything sounds brighter, even my music.",
+      "arabic": "كل شيء يبدو أبهى، حتى موسيقاي.",
+      "transliteration": "kullu shay'in yabdu abha, HaTTĀ mūsīqāya.",
+      "category": "Joy",
+      "generated_at": "2026-12-22T06:51:15.772518"
+    },
+    {
+      "english": "I love this rush of happiness.",
+      "arabic": "أحب هذا الاندفاع بالفرح.",
+      "transliteration": "uHibbu hādhā al-indiFā' bil-farH.",
+      "category": "Joy",
+      "generated_at": "2026-12-22T06:51:15.772518"
+    },
+    {
+      "english": "My mind feels clear and light.",
+      "arabic": "ذهني صافٍ وخفيف، بفضل الفرحة.",
+      "transliteration": "dhihnī sāfī wa-khafiF, bi-faDli al-farHa.",
+      "category": "Joy",
+      "generated_at": "2026-12-22T06:51:15.772518"
+    },
+    {
+      "english": "I just hugged someone I needed.",
+      "arabic": "حضنْتُ شخصًا كنت أحتاجه.",
+      "transliteration": "HaDNtu shakhsan kuntu aHtaguhu.",
+      "category": "Joy",
+      "generated_at": "2026-12-22T06:51:15.772518"
+    },
+    {
+      "english": "I’m smiling because I’m present.",
+      "arabic": "أبتسم لأنني موجود هنا والآن.",
+      "transliteration": "abtasim li'anni anā mawjūd hunā wa-l-ān.",
+      "category": "Joy",
+      "generated_at": "2026-12-22T06:51:15.772518"
+    },
+    {
+      "english": "I do the right thing, on purpose.",
+      "arabic": "أفعل الشيء الصحيح، بِهَدَفٍ",
+      "transliteration": "af-`a-lu ash-shay'a as-sahi-h, bi-ha-dafin",
+      "category": "Purpose",
+      "generated_at": "2026-12-22T06:51:15.772518"
+    },
+    {
+      "english": "What matters most becomes my next step.",
+      "arabic": "الأهم يصبح خطوتي التالية،",
+      "transliteration": "al-ahammu yaSIR khat-wati-at-ta-liya,",
+      "category": "Purpose",
+      "generated_at": "2026-12-22T06:51:15.772518"
+    },
+    {
+      "english": "I keep asking, why does this matter?",
+      "arabic": "أسأل نفسي دائمًا، لماذا هذا مهم؟",
+      "transliteration": "as-`a-lu naf-si dayman, li-ma-dha ha-Tha muhimm?",
+      "category": "Purpose",
+      "generated_at": "2026-12-22T06:51:15.772518"
+    },
+    {
+      "english": "I choose actions that create real value.",
+      "arabic": "أختار أفعالًا تخلق قيمة حقيقية،",
+      "transliteration": "a-khta-ru af-`a-lan tu-khliq qi-matan haqiqiyya,",
+      "category": "Purpose",
+      "generated_at": "2026-12-22T06:51:15.772518"
+    },
+    {
+      "english": "My purpose turns confusion into direction.",
+      "arabic": "هَدَفي يحوِّل الحيرة إلى اتجاه،",
+      "transliteration": "ha-dafi yuHawwilu al-ḥay-ratan i-la iTija-h,",
+      "category": "Purpose",
+      "generated_at": "2026-12-22T06:51:15.772518"
+    },
+    {
+      "english": "I protect my promise to myself.",
+      "arabic": "أحمي وعدي مع نفسي،",
+      "transliteration": "aH-mi wa`di ma`a naf-si,",
+      "category": "Purpose",
+      "generated_at": "2026-12-22T06:51:15.772518"
+    },
+    {
+      "english": "I stop chasing, and start building.",
+      "arabic": "أتوقَّف عن المطاردة، وأبدأ بالبناء،",
+      "transliteration": "a-tu-qif `an al-maTaarada, wa-abda bil-binaa',",
+      "category": "Purpose",
+      "generated_at": "2026-12-22T06:51:15.772518"
+    },
+    {
+      "english": "I cook a new recipe each week.",
+      "arabic": "أطبخ وصفة جديدة كل أسبوع.",
+      "transliteration": "WA jadida K usbu.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-22T06:51:15.772518"
+    },
+    {
+      "english": "I play oud sessions for pure joy.",
+      "arabic": "أعزف على العود جلسات صغيرة من أجل الفرح.",
+      "transliteration": "ʿalá al-ʿūd jalasāt ṣaghīrah min ajl al-farḥ.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-22T06:51:15.772518"
+    },
+    {
+      "english": "I go for night walks to think.",
+      "arabic": "أمشي ليلًا كي أفكّر بهدوء.",
+      "transliteration": "la ki .",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-22T06:51:15.772518"
+    },
+    {
+      "english": "I keep plants alive, not perfect.",
+      "arabic": "أحاول إبقاء نباتاتي على قيد الحياة، بدون كمال.",
+      "transliteration": "nabātātī ʿalá qyd al-ḥayāh, kamāl.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-22T06:51:15.772518"
+    },
+    {
+      "english": "I make simple origami on weekends.",
+      "arabic": "أطوي الورق بطريقة الأوريغامي في عطلة نهاية الأسبوع.",
+      "transliteration": "al-waraq bī-ta-rīqa al-ūrīgāmī fī ʿaṭlat nihāyat al-usbuʿ.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-22T06:51:15.772518"
+    },
+    {
+      "english": "I listen to Qur’an recitation sometimes.",
+      "arabic": "أستمع أحيانًا لتلاوة القرآن.",
+      "transliteration": "al-qur’ān.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-22T06:51:15.772518"
+    },
+    {
+      "english": "I organize my desk, then relax.",
+      "arabic": "أرتّب مكتبي أولًا، ثم أرتاح.",
+      "transliteration": "M awwalan, ṯumma artaḥ.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-22T06:51:15.772518"
+    },
+    {
+      "english": "What time is breakfast served?",
+      "arabic": "متى يتم تقديم الفطور؟",
+      "transliteration": "mataa yutam taqdim al-fatour?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-22T06:51:15.772518"
+    },
+    {
+      "english": "Can I get a quiet room?",
+      "arabic": "هل يمكنني الحصول على غرفة هادئة؟",
+      "transliteration": "hal yumkinuni al-husool ʿalaa ghurfah haadiya?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-22T06:51:15.772518"
+    },
+    {
+      "english": "Is there a safe in the room?",
+      "arabic": "هل يوجد صندوق أمان في الغرفة؟",
+      "transliteration": "hal yuwjad sa-boxaman fi al-ghurfah?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-22T06:51:15.772518"
+    },
+    {
+      "english": "Do you offer breakfast to-go?",
+      "arabic": "هل تقدمون الفطور للتسليم؟",
+      "transliteration": "hal taqdimoon al-fatour lil-tasleem?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-22T06:51:15.772518"
+    },
+    {
+      "english": "I need an invoice for my company.",
+      "arabic": "أحتاج فاتورة باسم الشركة.",
+      "transliteration": "ahtajee faa-toorat bi-ism as-sharika.",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-22T06:51:15.772518"
+    },
+    {
+      "english": "Do you have a laundry service?",
+      "arabic": "هل لديكم خدمة غسيل الملابس؟",
+      "transliteration": "hal ladaykum khidmat ghusl al-malaabis?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-22T06:51:15.772518"
+    },
+    {
+      "english": "Can I book a taxi at reception?",
+      "arabic": "هل يمكنني حجز سيارة أجرة من الاستقبال؟",
+      "transliteration": "hal yumkinuni hujz sayyarah ujrah min al-istiqbaal?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-22T06:51:15.772518"
+    },
+    {
+      "english": "Can I get a stretch routine",
+      "arabic": "هل يمكنك أن تعطيني روتين تمارين إطالة",
+      "transliteration": "hal yumkinuka an tu'atinni rīn iṭāla",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-22T06:51:15.772518"
+    },
+    {
+      "english": "How long is the cooldown here",
+      "arabic": "كم مدة التهدئة هنا بعد التمرين",
+      "transliteration": "kam muddat at-tahdi'a huna ba'da at-tamrin",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-22T06:51:15.772518"
+    },
+    {
+      "english": "Do you have free classes today",
+      "arabic": "هل عندكم حصص مجانية اليوم",
+      "transliteration": "hal 'indakum ḥuṣaṣ majaniyya alyawm",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-22T06:51:15.772518"
+    },
+    {
+      "english": "Where's the stretching area",
+      "arabic": "أين منطقة الإطالة في النادي",
+      "transliteration": "ayna minṭaqat al-iṭāla fi an-nādī",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-22T06:51:15.772518"
+    },
+    {
+      "english": "I need a seat for my heart rate",
+      "arabic": "احتاج كرسيًا لقياس نبض قلبي",
+      "transliteration": "aḥtāj karseeyan li-qiyās nabḍ qalbī",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-22T06:51:15.772518"
+    },
+    {
+      "english": "Can I test my fitness level",
+      "arabic": "هل يمكنني اختبار مستوى لياقتي الآن",
+      "transliteration": "hal yumkinunī ikhtibār mustawā liyaqatī al-ān",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-22T06:51:15.772518"
+    },
+    {
+      "english": "What’s a good interval workout",
+      "arabic": "ما أفضل تمرين فترات لتحسين اللياقة",
+      "transliteration": "mā afḍal tamrin fatrāt li-taḥsīn al-liyāqa",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-22T06:51:15.772518"
+    },
+    {
+      "english": "You show up for the little stuff",
+      "arabic": "تَظْهَرُ مَعِي حتى في التفاصيل الصغيرة",
+      "transliteration": "taZharu meʿa i th th a wa dhi l-aSghira",
+      "category": "Friendship",
+      "generated_at": "2026-12-22T06:51:15.772518"
+    },
+    {
+      "english": "We can be real, no masks",
+      "arabic": "نقدر نكون صادقين، بلا أقنعة",
+      "transliteration": "naqdir n SaaDiqeen, bila aqniʿa",
+      "category": "Friendship",
+      "generated_at": "2026-12-22T06:51:15.772518"
+    },
+    {
+      "english": "I feel lighter after we talk",
+      "arabic": "أحس أني أخفّ بعد ما نتكلم",
+      "transliteration": "aHsu anni aKhaf baʿd ma n tata kallem",
+      "category": "Friendship",
+      "generated_at": "2026-12-22T06:51:15.772518"
+    },
+    {
+      "english": "You don’t let me disappear",
+      "arabic": "ما تخلّيني أختفي",
+      "transliteration": "ma takh-llee-ni a khtafi",
+      "category": "Friendship",
+      "generated_at": "2026-12-22T06:51:15.772518"
+    },
+    {
+      "english": "Your support means everything to me",
+      "arabic": "دعمك يعني كل شيء بالنسبة إلي",
+      "transliteration": "daʿmuk yaʿni kull shayʾ bil-nisba li",
+      "category": "Friendship",
+      "generated_at": "2026-12-22T06:51:15.772518"
+    },
+    {
+      "english": "Let’s make plans and stick to them",
+      "arabic": "خلّينا نعمل خطط ونلتزم فيها",
+      "transliteration": "khallina naʿmal kh To t wa naltazim fiha",
+      "category": "Friendship",
+      "generated_at": "2026-12-22T06:51:15.772518"
+    },
+    {
+      "english": "You hear me, even between the lines",
+      "arabic": "تسمعني حتى بين السطور",
+      "transliteration": "tasmaʿni hatta bayna as-suTUr",
+      "category": "Friendship",
+      "generated_at": "2026-12-22T06:51:15.772518"
+    },
+    {
+      "english": "I can start again, right now.",
+      "arabic": "أستطيع أن أبدأ من جديد الآن،",
+      "transliteration": "astaTii an abda’a min jadeed an’iilan",
+      "category": "Positive Life",
+      "generated_at": "2026-12-22T06:51:15.772518"
+    },
+    {
+      "english": "Hope is a habit I practice.",
+      "arabic": "الأمل عادة أتمرن عليها كل يوم،",
+      "transliteration": "al-aml ʿaada tamarrin ʿalayha kulla yawm",
+      "category": "Positive Life",
+      "generated_at": "2026-12-22T06:51:15.772518"
+    },
+    {
+      "english": "I name it, then I release it.",
+      "arabic": "أسمّي شعوري ثم أُطلِقه بهدوء،",
+      "transliteration": "usammii shaʿuuri thumma uTliquhu bihuduu’n",
+      "category": "Positive Life",
+      "generated_at": "2026-12-22T06:51:15.772518"
+    },
+    {
+      "english": "Soft thoughts help my whole day.",
+      "arabic": "الأفكار اللطيفة تُحسّن يومي كله،",
+      "transliteration": "al-afkaar al-lateefa tuHassin ya kullahu",
+      "category": "Positive Life",
+      "generated_at": "2026-12-22T06:51:15.772518"
+    },
+    {
+      "english": "I look for solutions, not blame.",
+      "arabic": "أبحث عن حلول، لا عن لوم،",
+      "transliteration": "aHthuru ʿan huLuul, la ʿan lawm",
+      "category": "Positive Life",
+      "generated_at": "2026-12-22T06:51:15.772518"
+    },
+    {
+      "english": "My pace is enough, today.",
+      "arabic": "إيقاعي يكفيني اليوم،",
+      "transliteration": "iiqaaYi yakfinii al-yawm",
+      "category": "Positive Life",
+      "generated_at": "2026-12-22T06:51:15.772518"
+    },
+    {
+      "english": "I choose calm over quick reactions.",
+      "arabic": "أختار الهدوء بدل ردات الفعل السريعة،",
+      "transliteration": "aaar al-huduu’a badal ruddāt al-fiʿl as-sariiʿa",
+      "category": "Positive Life",
+      "generated_at": "2026-12-22T06:51:15.772518"
     }
   ],
-  "last_updated": "2026-12-21T05:52:59.082685"
+  "last_updated": "2026-12-22T06:51:15.772518"
 }
