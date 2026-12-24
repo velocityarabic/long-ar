@@ -98151,7 +98151,399 @@
       "transliteration": "astaTi an aHtamil al-intidaar bi-huduu’.",
       "category": "Patience",
       "generated_at": "2026-12-23T06:14:23.951793"
+    },
+    {
+      "english": "Start now, even if it's awkward.",
+      "arabic": "ابدأ الآن، حتى لو كان الأمر محرجًا.",
+      "transliteration": "ibda' alaan, hatta law kaana al-amr muharibaan.",
+      "category": "Success",
+      "generated_at": "2026-12-24T06:20:13.186495"
+    },
+    {
+      "english": "Small wins add up, quietly.",
+      "arabic": "الانتصارات الصغيرة تتراكم بهدوء.",
+      "transliteration": "al-intisarat as-saghira tata_raakam bihadou'.",
+      "category": "Success",
+      "generated_at": "2026-12-24T06:20:13.186495"
+    },
+    {
+      "english": "Let your values guide your day.",
+      "arabic": "خَلِّ قيمك ترشد يومك.",
+      "transliteration": "khall qiyamak turshid yawmaka.",
+      "category": "Success",
+      "generated_at": "2026-12-24T06:20:13.186495"
+    },
+    {
+      "english": "Focus on action, not perfection.",
+      "arabic": "ركّز على الفعل لا على الكمال.",
+      "transliteration": "rakkez 'ala al-fi'la la 'ala al-kamaal.",
+      "category": "Success",
+      "generated_at": "2026-12-24T06:20:13.186495"
+    },
+    {
+      "english": "You learn fastest by trying.",
+      "arabic": "تتعلم أسرع لما تجرب.",
+      "transliteration": "tata'allam asra' lama tajrib.",
+      "category": "Success",
+      "generated_at": "2026-12-24T06:20:13.186495"
+    },
+    {
+      "english": "Make it measurable, then do it.",
+      "arabic": "اجعلها قابلة للقياس، ثم نفّذها.",
+      "transliteration": "ij'alha qaabila lil-qiyas, thumma naffidhha.",
+      "category": "Success",
+      "generated_at": "2026-12-24T06:20:13.186495"
+    },
+    {
+      "english": "Momentum is built in minutes.",
+      "arabic": "الزخم يتكوّن في دقائق.",
+      "transliteration": "az-zakhm yatakawwan fi daqaiq.",
+      "category": "Success",
+      "generated_at": "2026-12-24T06:20:13.186495"
+    },
+    {
+      "english": "Let humility lead your decisions.",
+      "arabic": "لِتَقُدْكِمَ التواضُعُ قَراراتِك.",
+      "transliteration": "Litqʊdki ma at-tawāduʿ qarrarātik,",
+      "category": "Wisdom",
+      "generated_at": "2026-12-24T06:20:13.186495"
+    },
+    {
+      "english": "Be honest, even when it costs.",
+      "arabic": "كُن صادقا، حتى لو كلّفك ذلك.",
+      "transliteration": "Kun ṣādiqan, ḥattā law kulla fakla ḏālika.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-24T06:20:13.186495"
+    },
+    {
+      "english": "Choose the right, not the loud.",
+      "arabic": "اختر الصواب لا الضوضاء.",
+      "transliteration": "Ikhtar aṣ-ṣawāb lā aḍ-ḍawḍāʾ.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-24T06:20:13.186495"
+    },
+    {
+      "english": "Your values are your compass.",
+      "arabic": "قِيَمُكَ بوصِلَتُكَ.",
+      "transliteration": "Qiyamuka buwṣal-tuk.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-24T06:20:13.186495"
+    },
+    {
+      "english": "Learn to say no, calmly.",
+      "arabic": "تَعَلَّم أن تقول لا، بهدوء.",
+      "transliteration": "Taʿallam an taqūl lā, bihudūʾ.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-24T06:20:13.186495"
+    },
+    {
+      "english": "Don’t borrow tomorrow’s worry.",
+      "arabic": "لا تُحمِّلْ غدًا همَّ اليوم.",
+      "transliteration": "Lā tuḥammil ghadan hamma al-yawm.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-24T06:20:13.186495"
+    },
+    {
+      "english": "When in doubt, be kind first.",
+      "arabic": "إن شَكَكْت، ابدَأ باللطف.",
+      "transliteration": "In shakakt, ibdaʾ bil-luṭf.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-24T06:20:13.186495"
+    },
+    {
+      "english": "I savor this quiet right now",
+      "arabic": "أستمتع بهذا الهدوء الآن",
+      "transliteration": "astamti'u bihadha alhudoo'a alaan",
+      "category": "Happiness",
+      "generated_at": "2026-12-24T06:20:13.186495"
+    },
+    {
+      "english": "My heart feels open and kind",
+      "arabic": "قلبي مفتوح ولطيف",
+      "transliteration": "qalbi maftooH o laTeef",
+      "category": "Happiness",
+      "generated_at": "2026-12-24T06:20:13.186495"
+    },
+    {
+      "english": "I laugh, then I feel lighter",
+      "arabic": "أضحك، ثم أخف",
+      "transliteration": "adhkak, thumma akhaf",
+      "category": "Happiness",
+      "generated_at": "2026-12-24T06:20:13.186495"
+    },
+    {
+      "english": "I unclog my mind with music",
+      "arabic": "أنظّف ذهني بالموسيقى",
+      "transliteration": "anazzif dhihni bilmoosiqa",
+      "category": "Happiness",
+      "generated_at": "2026-12-24T06:20:13.186495"
+    },
+    {
+      "english": "A clean cup, a happy morning",
+      "arabic": "فنجان نظيف، صباح سعيد",
+      "transliteration": "finjaan nayeef, sabah sa'eed",
+      "category": "Happiness",
+      "generated_at": "2026-12-24T06:20:13.186495"
+    },
+    {
+      "english": "I say yes to one good plan",
+      "arabic": "أقول نعم لخطة جيدة واحدة",
+      "transliteration": "aQool naam liKhTata jayyida wahida",
+      "category": "Happiness",
+      "generated_at": "2026-12-24T06:20:13.186495"
+    },
+    {
+      "english": "I notice beauty in tiny places",
+      "arabic": "ألاحظ الجمال في أماكن صغيرة",
+      "transliteration": "aU Halij aljamal fi amakin sagheerah",
+      "category": "Happiness",
+      "generated_at": "2026-12-24T06:20:13.186495"
+    },
+    {
+      "english": "Pause, soften your shoulders, continue.",
+      "arabic": "توقّف، لِيّن كتفيك، وكمّل.",
+      "transliteration": "Tawwaqaf, layyin katfayk, wakammil.",
+      "category": "Balance",
+      "generated_at": "2026-12-24T06:20:13.186495"
+    },
+    {
+      "english": "Keep your energy for what matters.",
+      "arabic": "وفّر طاقتك لما يهمّ فعلًا.",
+      "transliteration": "Waffir aaqatak limā yuhimm fa‘ilan.",
+      "category": "Balance",
+      "generated_at": "2026-12-24T06:20:13.186495"
+    },
+    {
+      "english": "Do one thing, then let it settle.",
+      "arabic": "اعمل شيئًا واحدًا، ثم دعْه يهدأ.",
+      "transliteration": "I‘mal shay’an wāhidan, thumma da‘hu yahrā.",
+      "category": "Balance",
+      "generated_at": "2026-12-24T06:20:13.186495"
+    },
+    {
+      "english": "Trade urgency for calm, right now.",
+      "arabic": "استبدِل العجلة بالهدوء الآن.",
+      "transliteration": "Istabdil al-‘ajala bil-hudū’ al-ān.",
+      "category": "Balance",
+      "generated_at": "2026-12-24T06:20:13.186495"
+    },
+    {
+      "english": "Breathe out, and reset your pace.",
+      "arabic": "زفِرْ بهدوء، واعمَل على ضبط إيقاعك.",
+      "transliteration": "Zafir bi hudū’, wa‘mal ‘alā dabt īqā‘ik.",
+      "category": "Balance",
+      "generated_at": "2026-12-24T06:20:13.186495"
+    },
+    {
+      "english": "You can slow down without quitting.",
+      "arabic": "تستطيع أن تُبطئ دون أن تتراجع.",
+      "transliteration": "Tastaṭī‘ an tUbi’ṭi’ dūna an tata‘ajj.",
+      "category": "Balance",
+      "generated_at": "2026-12-24T06:20:13.186495"
+    },
+    {
+      "english": "Balance your day with small kindnesses.",
+      "arabic": "وازن يومك بلُطف صغير.",
+      "transliteration": "Wāzin yawmaka bil-lutf ṣaghīr.",
+      "category": "Balance",
+      "generated_at": "2026-12-24T06:20:13.186495"
+    },
+    {
+      "english": "Try a twist on your routine",
+      "arabic": "جرّب لمسة غريبة على روتينك اليومي،",
+      "transliteration": "JARRIB LAMSa GHAREEBA ALA ROUTINIK ALYAWMI,",
+      "category": "Creativity",
+      "generated_at": "2026-12-24T06:20:13.186495"
+    },
+    {
+      "english": "Answer it with sound, not words",
+      "arabic": "جاوبها بصوت، لا بالكلمات،",
+      "transliteration": "JAWWIBHA BI SOUWT, LA BIL KALIMAT,",
+      "category": "Creativity",
+      "generated_at": "2026-12-24T06:20:13.186495"
+    },
+    {
+      "english": "Give your idea a deadline today",
+      "arabic": "اعطِ فكرتك موعدًا نهائيًا اليوم،",
+      "transliteration": "AATIH FIKRATAK MAWEDAN NAHAIYAN ALYAWM,",
+      "category": "Creativity",
+      "generated_at": "2026-12-24T06:20:13.186495"
+    },
+    {
+      "english": "Swap roles, you be the audience",
+      "arabic": "بدّل الأدوار، كن أنت الجمهور،",
+      "transliteration": "BADDI L ADOAR, KUN ANTA ALJUMHUR,",
+      "category": "Creativity",
+      "generated_at": "2026-12-24T06:20:13.186495"
+    },
+    {
+      "english": "Start with the ending you want",
+      "arabic": "ابدأ بالنتيجة التي تتمنىها،",
+      "transliteration": "IBDA BIL NATIGA AL-LATI TATAMANNAAHA,",
+      "category": "Creativity",
+      "generated_at": "2026-12-24T06:20:13.186495"
+    },
+    {
+      "english": "Steal a rhythm from music",
+      "arabic": "سرق الإيقاع من أغنية،",
+      "transliteration": "SARUQ IL IQA' M N AGHNIYA,",
+      "category": "Creativity",
+      "generated_at": "2026-12-24T06:20:13.186495"
+    },
+    {
+      "english": "Turn one question into a dare",
+      "arabic": "حوّل السؤال إلى تحدٍّ صغير،",
+      "transliteration": "Hawwil AS SO'AL ILA TAHADDIN SAGHEER,",
+      "category": "Creativity",
+      "generated_at": "2026-12-24T06:20:13.186495"
+    },
+    {
+      "english": "Which account offers the best interest?",
+      "arabic": "أي حساب يعطي أفضل فائدة؟",
+      "transliteration": "Ay hisab yuʿTI afDal fAIda?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-24T06:20:13.186495"
+    },
+    {
+      "english": "I want to transfer money to my card.",
+      "arabic": "أريد تحويل المال إلى بطاقتي.",
+      "transliteration": "Ureedu tahweel al-mAla ila baTaqati.",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-24T06:20:13.186495"
+    },
+    {
+      "english": "Can I change my transfer reference?",
+      "arabic": "هل يمكنني تغيير مرجع التحويل؟",
+      "transliteration": "Hal yumkinni taghyeer marjiʿ at-tahweel?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-24T06:20:13.186495"
+    },
+    {
+      "english": "What fees apply to international transfers?",
+      "arabic": "كم الرسوم للتحويلات الدولية؟",
+      "transliteration": "Kam arRusoom li-tahweelAt ad-duWliyya?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-24T06:20:13.186495"
+    },
+    {
+      "english": "I think my card is lost.",
+      "arabic": "أظن أن بطاقتي ضاعت.",
+      "transliteration": "Aẓunn an baTaqati ḍAat.",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-24T06:20:13.186495"
+    },
+    {
+      "english": "Can you replace my expired card?",
+      "arabic": "هل يمكنكم استبدال بطاقتي المنتهية؟",
+      "transliteration": "Hal yumkinukum iStibdAl baTaqati al-munTahiyya?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-24T06:20:13.186495"
+    },
+    {
+      "english": "I need cash in another currency.",
+      "arabic": "أحتاج سحب نقدي بعملة مختلفة.",
+      "transliteration": "UḥtAju saḥb naQDi bi-ʿumla mukhtalifa.",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-24T06:20:13.186495"
+    },
+    {
+      "english": "Hi, how’s your morning treating you?",
+      "arabic": "أهلاً، كيف صباحك معك اليوم؟",
+      "transliteration": "AHLAN, kaifa SABAHAKA ma'aka ALYawm?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-24T06:20:13.186495"
+    },
+    {
+      "english": "What’s a friendly way to greet here?",
+      "arabic": "ما هي التحية الودية هنا؟",
+      "transliteration": "MA HiyA AT-TAHYYA ALWiyA hUNA?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-24T06:20:13.186495"
+    },
+    {
+      "english": "Do you prefer greetings at work or out?",
+      "arabic": "هل تفضل التحية في العمل أم خارج العمل؟",
+      "transliteration": "HAL tafd at-TAHYYA fi al-3amal am khĀrij al-3amal?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-24T06:20:13.186495"
+    },
+    {
+      "english": "I’m delighted to meet you, truly.",
+      "arabic": "تشرفت بلقائك، فعلاً.",
+      "transliteration": "TASHARRAFTU bi-liqā'ika, F3LAN.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-24T06:20:13.186495"
+    },
+    {
+      "english": "Can we exchange greetings, just quickly?",
+      "arabic": "هل نُبادل التحية بسرعة؟",
+      "transliteration": "HAL nbĀdilu at-taḥiyyA bisur'ah?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-24T06:20:13.186495"
+    },
+    {
+      "english": "How should I say hello politely?",
+      "arabic": "كيف أقول مرحباً بأدب؟",
+      "transliteration": "KAIF aqool MARHABAN bi-adab?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-24T06:20:13.186495"
+    },
+    {
+      "english": "Are you comfortable with a warm smile?",
+      "arabic": "هل ترتاح لابتسامة ودودة؟",
+      "transliteration": "HAL tartaah li-ibtisĀmah wawdūdah?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-24T06:20:13.186495"
+    },
+    {
+      "english": "Ask for help, no need to be tough",
+      "arabic": "اطلب المساعدة، لا تحتاج لتبدو قويًا",
+      "transliteration": "IStalib al-musaA'ada, la taHtaju litabdu qawiyyan",
+      "category": "Courage",
+      "generated_at": "2026-12-24T06:20:13.186495"
+    },
+    {
+      "english": "Go first, and let others follow your lead",
+      "arabic": "تقدّم أولًا، ودَع الآخرين يتبعونك",
+      "transliteration": "Taqaddam awwalan, wa daa' al-akhariin yattabi'oonaka",
+      "category": "Courage",
+      "generated_at": "2026-12-24T06:20:13.186495"
+    },
+    {
+      "english": "Tell the truth, softly and clearly",
+      "arabic": "قل الحقيقة، بهدوء وبوضوح",
+      "transliteration": "Qul al-Hiqqah, bihudoo' wa biwuDooH",
+      "category": "Courage",
+      "generated_at": "2026-12-24T06:20:13.186495"
+    },
+    {
+      "english": "Name the fear, then breathe and act",
+      "arabic": "سمِّ الخوف، ثم تنفّس وامضِ",
+      "transliteration": "Samm il-khawf, thumma naffas w-amDi",
+      "category": "Courage",
+      "generated_at": "2026-12-24T06:20:13.186495"
+    },
+    {
+      "english": "Take the unpopular option, if it’s right",
+      "arabic": "اختر الخيار غير المعتاد، إذا كان صحيحًا",
+      "transliteration": "Ikhtaar il-khiyaar ghayr al-mu'taad, idha kana saHiHaan",
+      "category": "Courage",
+      "generated_at": "2026-12-24T06:20:13.186495"
+    },
+    {
+      "english": "Apologize quickly, then fix what’s wrong",
+      "arabic": "اعتذر بسرعة، ثم أصلح ما أفسدت",
+      "transliteration": "I'tadhir sarI'an, thumma ASliH ma asfa't",
+      "category": "Courage",
+      "generated_at": "2026-12-24T06:20:13.186495"
+    },
+    {
+      "english": "Protect your future, even if it hurts now",
+      "arabic": "احمِ مستقبلك، حتى لو كان مؤلمًا الآن",
+      "transliteration": "aHmi mustaqbalak, hatta law kana mu'liman al-aan",
+      "category": "Courage",
+      "generated_at": "2026-12-24T06:20:13.186495"
     }
   ],
-  "last_updated": "2026-12-23T06:14:23.951793"
+  "last_updated": "2026-12-24T06:20:13.186495"
 }
