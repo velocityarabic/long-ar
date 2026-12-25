@@ -98543,7 +98543,399 @@
       "transliteration": "aHmi mustaqbalak, hatta law kana mu'liman al-aan",
       "category": "Courage",
       "generated_at": "2026-12-24T06:20:13.186495"
+    },
+    {
+      "english": "I grow by correcting gently.",
+      "arabic": "أكبر بتحسين الخطأ بلطف.",
+      "transliteration": "akbaru bi tuhsīn al-khaṭa’ bil luṭf",
+      "category": "Growth",
+      "generated_at": "2026-12-25T06:21:49.069280"
+    },
+    {
+      "english": "Each day, I learn one useful phrase.",
+      "arabic": "كل يوم أتعلم عبارة واحدة مفيدة.",
+      "transliteration": "kull yawmin a ta‘allamu ‘ibāra wāḥida mufīda",
+      "category": "Growth",
+      "generated_at": "2026-12-25T06:21:49.069280"
+    },
+    {
+      "english": "I practice until it feels familiar.",
+      "arabic": "أتدرب حتى يصير الكلام مألوفًا.",
+      "transliteration": "a tadarrabu ḥattā yaṣīr al-kalām ma’lūfan",
+      "category": "Growth",
+      "generated_at": "2026-12-25T06:21:49.069280"
+    },
+    {
+      "english": "My confidence grows when I speak first.",
+      "arabic": "تزداد ثقتي حين أتكلم أولًا.",
+      "transliteration": "tazdad thiqatī ḥīna a takallamu awwalan",
+      "category": "Growth",
+      "generated_at": "2026-12-25T06:21:49.069280"
+    },
+    {
+      "english": "I learn from my pause, not fear.",
+      "arabic": "أتعلم من توقفتي، لا من خوفي.",
+      "transliteration": "a ta‘allamu min tawqifati, lā min khawfī",
+      "category": "Growth",
+      "generated_at": "2026-12-25T06:21:49.069280"
+    },
+    {
+      "english": "I turn feedback into my next sentence.",
+      "arabic": "حوّلت الملاحظة إلى جملتي القادمة.",
+      "transliteration": "ḥawwalt al-malāḥaẓa ilā jamlatī al-qādima",
+      "category": "Growth",
+      "generated_at": "2026-12-25T06:21:49.069280"
+    },
+    {
+      "english": "I ask, then I answer out loud.",
+      "arabic": "أسأل، ثم أجيب بصوت مسموع.",
+      "transliteration": "as’alu, thumma ujību bi ṣawt masmū‘",
+      "category": "Growth",
+      "generated_at": "2026-12-25T06:21:49.069280"
+    },
+    {
+      "english": "Can you help me draft the email?",
+      "arabic": "هل يمكنك مساعدتي في صياغة البريد الإلكتروني؟",
+      "transliteration": "Hal yumkinuka musaaDATI fi siYAghat al-breeD al-ikTORonI?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-25T06:21:49.069280"
+    },
+    {
+      "english": "I need a new badge for today.",
+      "arabic": "أحتاج بطاقة دخول جديدة اليوم.",
+      "transliteration": "AHTaj baTAqat duKhoOL JADEEdah alyawm.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-25T06:21:49.069280"
+    },
+    {
+      "english": "Where do I send documents for approval?",
+      "arabic": "أين أرسل المستندات للموافقة؟",
+      "transliteration": "Ayna ursil al-mustandaT lilmUWAfaqa?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-25T06:21:49.069280"
+    },
+    {
+      "english": "Please book me for the conference room.",
+      "arabic": "من فضلك احجز لي غرفة الاجتماعات.",
+      "transliteration": "Min faDlak aHJiz li ghurfat al-ijtimA'At.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-25T06:21:49.069280"
+    },
+    {
+      "english": "Who covers the reception desk today?",
+      "arabic": "من يتولى استقبال المراجعين اليوم؟",
+      "transliteration": "Man yataWallaa istiqBAal al-murAji'een alyawm?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-25T06:21:49.069280"
+    },
+    {
+      "english": "Let me grab the signed sheet.",
+      "arabic": "سأحضر ورقة التوقيع الآن.",
+      "transliteration": "SaAHdur waraqat at-Taqyea' an.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-25T06:21:49.069280"
+    },
+    {
+      "english": "Can we do a quick walkthrough instead?",
+      "arabic": "هل يمكننا عمل جولة سريعة بدلًا من ذلك؟",
+      "transliteration": "Hal yumkinuna 'amal juwlah saREE'ah badalan min dhaalik?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-25T06:21:49.069280"
+    },
+    {
+      "english": "You’re moving mad, slow down",
+      "arabic": "إنت شغال زيادة، هديها شوية",
+      "transliteration": "inta SHAAGIL ZIYAADA, HEDDIHA SHUWAYYA",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-25T06:21:49.069280"
+    },
+    {
+      "english": "What’s the vibe right now?",
+      "arabic": "إيه الجو دلوقتي؟",
+      "transliteration": "eih EL-jou dalo2ti?",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-25T06:21:49.069280"
+    },
+    {
+      "english": "I’m stuck in traffic again",
+      "arabic": "لسه عالق في الزحمة",
+      "transliteration": "lissa 3AALIQ fi EZZEHMA",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-25T06:21:49.069280"
+    },
+    {
+      "english": "Come here, quick, listen",
+      "arabic": "تعالى هنا، بسرعة اسمعني",
+      "transliteration": "ta3aala HENA, SARAA3A isme3ni",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-25T06:21:49.069280"
+    },
+    {
+      "english": "Don’t start, please not again",
+      "arabic": "متبدأش تاني، بليز",
+      "transliteration": "matbdaash taani, pliz",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-25T06:21:49.069280"
+    },
+    {
+      "english": "I didn’t mean it like that",
+      "arabic": "أنا كنت ما قصديش كده",
+      "transliteration": "ana KINT ma QASDIES KEDH",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-25T06:21:49.069280"
+    },
+    {
+      "english": "That’s not fair, for real",
+      "arabic": "ده مش عادل، بجد",
+      "transliteration": "deh mish 3Aadel, BAD2",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-25T06:21:49.069280"
+    },
+    {
+      "english": "Tell me about the family stories tradition.",
+      "arabic": "احكِ لي عن تقليد حكاية العائلة.",
+      "transliteration": "Hakk l-i an taqleed hikayat al-ʿaaylaH.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-25T06:21:49.069280"
+    },
+    {
+      "english": "Before dinner, is there a blessing?",
+      "arabic": "قبل العشاء، هل هناك دعاء تقليدي؟",
+      "transliteration": "Qabla al-ʿishaa, hal hunaa ka daʿaa taqleedii?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-25T06:21:49.069280"
+    },
+    {
+      "english": "Do you visit relatives on Friday?",
+      "arabic": "هل تزور الأقارب يوم الجمعة؟",
+      "transliteration": "Hal tazoor al-aqarib yawm al-jumʿa?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-25T06:21:49.069280"
+    },
+    {
+      "english": "What do you do when someone returns?",
+      "arabic": "ماذا تفعلون عندما يعود شخص ما؟",
+      "transliteration": "Madhā tafaʿaloona ʿindamā yaʿood shakhs mā?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-25T06:21:49.069280"
+    },
+    {
+      "english": "I love the perfume and incense here.",
+      "arabic": "أحب رائحة العود والعطر هنا.",
+      "transliteration": "Uhibb riiHatat al-ʿoud wa al-ʿitr huna.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-25T06:21:49.069280"
+    },
+    {
+      "english": "Is there a custom for breaking bread?",
+      "arabic": "هل يوجد تقليد لكسر الخبز معًا؟",
+      "transliteration": "Hal yujad taqleed likasr al-khubz maʿan?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-25T06:21:49.069280"
+    },
+    {
+      "english": "When do people share sweets with neighbors?",
+      "arabic": "متى يوزّع الناس الحلويات على الجيران؟",
+      "transliteration": "Mataa yuzaʿ al-nās al-Hulviyyāt ʿalā al-jaarān?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-25T06:21:49.069280"
+    },
+    {
+      "english": "Agreed, and I trust your judgment.",
+      "arabic": "موافق، وأثق بحُكمك.",
+      "transliteration": "Muwafiq, wa athiqu bi hukmika.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-25T06:21:49.069280"
+    },
+    {
+      "english": "I’m on board, let’s make it happen.",
+      "arabic": "أنا معك، لنعمل بها الآن.",
+      "transliteration": "Ana ma'ak, l-n’amal biha al-an.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-25T06:21:49.069280"
+    },
+    {
+      "english": "That’s fair, but I see a risk.",
+      "arabic": "هذا عادل، لكن أرى مخاطرة.",
+      "transliteration": "Hatha 'adil, lakin ara makhatura.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-25T06:21:49.069280"
+    },
+    {
+      "english": "I agree, yet we should check details.",
+      "arabic": "أوافق، لكن يجب أن نتأكد من التفاصيل.",
+      "transliteration": "Uafiq, la kin yajibu an nata'akkad min at-tafasil.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-25T06:21:49.069280"
+    },
+    {
+      "english": "No, I disagree, not based on feelings.",
+      "arabic": "لا، أختلف، ليس لأنني أشعر فقط.",
+      "transliteration": "La, ukhtalif, laysa li-anni asharu faqat.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-25T06:21:49.069280"
+    },
+    {
+      "english": "I’m not convinced, explain your logic.",
+      "arabic": "أنا غير مقتنع، فسّر منطقك.",
+      "transliteration": "Ana ghayr muqna', fasir mantiqak.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-25T06:21:49.069280"
+    },
+    {
+      "english": "I hear you, but the timing matters.",
+      "arabic": "سمعتك، لكن التوقيت مهم.",
+      "transliteration": "Sami'tuka, la kin at-tawqit muhimm.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-25T06:21:49.069280"
+    },
+    {
+      "english": "I notice my thoughts without following.",
+      "arabic": "ألاحظ أفكاري دون أن أتبعها.",
+      "transliteration": "Ulaahizu afkaari duuna an attabiAAaha.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-25T06:21:49.069280"
+    },
+    {
+      "english": "I name the feeling, softly.",
+      "arabic": "أسمّي الشعور بهدوء.",
+      "transliteration": "Usammii ash-shuAAura bihuduww.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-25T06:21:49.069280"
+    },
+    {
+      "english": "My mind can wander, and I track it.",
+      "arabic": "قد يتشتت ذهني، فأتابعه.",
+      "transliteration": "Qad yataShattat dhihni, faa atabaAAuH.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-25T06:21:49.069280"
+    },
+    {
+      "english": "I come back, one breath at a time.",
+      "arabic": "أعود خطوة خطوة مع كل نفس.",
+      "transliteration": "Aoodu khaTwa khaTwa maAA kull nafas.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-25T06:21:49.069280"
+    },
+    {
+      "english": "I listen to my inner pace.",
+      "arabic": "أصغي إلى إيقاعي الداخلي.",
+      "transliteration": "Ussani ila eeqaa'I al-daakhili.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-25T06:21:49.069280"
+    },
+    {
+      "english": "I feel the moment in my chest.",
+      "arabic": "أشعر باللحظة في صدري.",
+      "transliteration": "AshAAuru bil-lahdha fi sadri.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-25T06:21:49.069280"
+    },
+    {
+      "english": "I let the urge pass like a wave.",
+      "arabic": "أترك الرغبة تمر مثل موجة.",
+      "transliteration": "Uatruku ar-raghbah tamurr mithla mawjaH.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-25T06:21:49.069280"
+    },
+    {
+      "english": "First, I open my window, breathe.",
+      "arabic": "أولًا، أفتح النافذة وأتنفس.",
+      "transliteration": "awwalAn, aftaH an-nāfiḏa wa-atanaffas",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-25T06:21:49.069280"
+    },
+    {
+      "english": "I tie my shoelaces, then smile.",
+      "arabic": "أربط الحذاء، ثم أبتسم.",
+      "transliteration": "arrbiṭ al-ḥiḏā’, thumma abtasim",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-25T06:21:49.069280"
+    },
+    {
+      "english": "I make coffee, then start washing.",
+      "arabic": "أحضّر القهوة، ثم أبدأ الغسل.",
+      "transliteration": "uḥaḍr al-qahwa, thumma abda’ al-ghasl",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-25T06:21:49.069280"
+    },
+    {
+      "english": "I wash my face, wake up fully.",
+      "arabic": "أغسل وجهي، وأستيقظ تمامًا.",
+      "transliteration": "aghil wajhī, wa-astayqiḍ tamāmAn",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-25T06:21:49.069280"
+    },
+    {
+      "english": "I breathe in, and slow my shoulders.",
+      "arabic": "أستنشق، وأُبطّئ الكتفين.",
+      "transliteration": "astanšiq, wa-ubatti’ al-katfayn",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-25T06:21:49.069280"
+    },
+    {
+      "english": "I take a bathroom reset, no rush.",
+      "arabic": "أرتّب نفسي في الحمام، بلا استعجال.",
+      "transliteration": "arattib nafsī fī al-ḥammām, bilā isti‘jāl",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-25T06:21:49.069280"
+    },
+    {
+      "english": "Before work, I choose one simple goal.",
+      "arabic": "قبل العمل، أختار هدفًا بسيطًا واحدًا.",
+      "transliteration": "qabla al-‘amal, akhtār hadafan basīṭan wāḥidan",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-25T06:21:49.069280"
+    },
+    {
+      "english": "Can I get it gluten-free?",
+      "arabic": "هل يمكنني الحصول عليه بدون جلوتين؟",
+      "transliteration": "Hal yumkinuni al-husul 'alayhi bidun jaluteen?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-25T06:21:49.069280"
+    },
+    {
+      "english": "Do you have dairy-free options?",
+      "arabic": "هل لديكم خيارات بدون ألبان؟",
+      "transliteration": "Hal ladaykum ikhtiyarat bidun alban?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-25T06:21:49.069280"
+    },
+    {
+      "english": "What sauces come with this dish?",
+      "arabic": "ما هي الصلصات التي تأتي مع هذا الطبق؟",
+      "transliteration": "Ma hiya assalast allatatee taati ma'a hadha at-tabaq?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-25T06:21:49.069280"
+    },
+    {
+      "english": "Can I get it on the side?",
+      "arabic": "هل يمكن أن تضع الصوص على الجانب؟",
+      "transliteration": "Hal yumkin an tadu'a assaws 'ala al-jaanib?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-25T06:21:49.069280"
+    },
+    {
+      "english": "I’d like extra napkins, please.",
+      "arabic": "أود المزيد من المناديل، من فضلك.",
+      "transliteration": "Ode el-mazeed min al-manaadeel, min fadlak.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-25T06:21:49.069280"
+    },
+    {
+      "english": "Is there a lemon wedge included?",
+      "arabic": "هل يوجد إسفين ليمون مع الطبق؟",
+      "transliteration": "Hal yujad isbeen leemoon ma'a at-tabaq?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-25T06:21:49.069280"
+    },
+    {
+      "english": "I’ll take water, sparkling or still?",
+      "arabic": "سآخذ ماء، غازية أم بدون غاز؟",
+      "transliteration": "Sa'akhudh maa, ghaziya am bidun gaz?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-25T06:21:49.069280"
     }
   ],
-  "last_updated": "2026-12-24T06:20:13.186495"
+  "last_updated": "2026-12-25T06:21:49.069280"
 }
