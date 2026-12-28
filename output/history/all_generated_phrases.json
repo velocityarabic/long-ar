@@ -99719,7 +99719,399 @@
       "transliteration": "Ay mubnā yanbaghī an abHathu 'anhu?",
       "category": "Asking for Directions",
       "generated_at": "2026-12-27T05:57:56.847084"
+    },
+    {
+      "english": "Call emergency, I feel faint",
+      "arabic": "اتصل بالطوارئ، أنا أشعر بالإغماء",
+      "transliteration": "ittasil bi-t-tawaari', ana asha'ur bil-i ghmaa',",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-28T06:53:59.091904"
+    },
+    {
+      "english": "My skin is turning yellow, help",
+      "arabic": "جلدي يتحول إلى اللون الأصفر، ساعدوني",
+      "transliteration": "jildī yatahawwal ilā al-lawn al-asfar, sa'idooni",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-28T06:53:59.091904"
+    },
+    {
+      "english": "I have trouble speaking, urgent",
+      "arabic": "أعاني من صعوبة في الكلام، الأمر عاجل",
+      "transliteration": "a'aani min su'ūba fi al-kalām, al-amr 'ājil",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-28T06:53:59.091904"
+    },
+    {
+      "english": "One eye suddenly hurts, help me",
+      "arabic": "عين واحدة تؤلمني فجأة، ساعدوني",
+      "transliteration": "‘ayn wāhida tu’limunī fuja'atan, sa'idooni",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-28T06:53:59.091904"
+    },
+    {
+      "english": "I got bitten by a dog",
+      "arabic": "لقد تعرضت لعضة من كلب",
+      "transliteration": "laqad ta'arraḍtu li-‘aḍa min kalb",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-28T06:53:59.091904"
+    },
+    {
+      "english": "I cut my arm, it won’t stop",
+      "arabic": "قطعت ذراعي، لا يتوقف النزيف",
+      "transliteration": "qaṭa'tu dhirā'ī, lā yatawaqqaf an-nazīf",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-28T06:53:59.091904"
+    },
+    {
+      "english": "My tongue is swelling, help now",
+      "arabic": "لساني ينتفخ، ساعدوني الآن",
+      "transliteration": "lisānī yantafikh, sa'idooni al-ān",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-28T06:53:59.091904"
+    },
+    {
+      "english": "Happy birthday, let’s celebrate tonight!",
+      "arabic": "عيد ميلاد سعيد، لنحتفل الليلة!",
+      "transliteration": "iyd miiLAD saeid, linHTAFIL al-LAYla!",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-28T06:53:59.091904"
+    },
+    {
+      "english": "Can we do karaoke, please?",
+      "arabic": "هل يمكننا الغناء الكاريوكي، من فضلك؟",
+      "transliteration": "hal yumkinuna al-ghinaa al-kaarIYuki, min faDLIK?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-28T06:53:59.091904"
+    },
+    {
+      "english": "Your party playlist is so fun!",
+      "arabic": "لعبت الحفلة عندك موسيقى ممتعة جدًا!",
+      "transliteration": "la‘ibat al-HiFLA ‘indak muusIqa muT‘iTta jiddan!",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-28T06:53:59.091904"
+    },
+    {
+      "english": "Watch out, the confetti is flying!",
+      "arabic": "انتبهوا، الكونفيتي يطير الآن!",
+      "transliteration": "intaHibU, al-kONfEETii yatIYar al-AN!",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-28T06:53:59.091904"
+    },
+    {
+      "english": "I brought vegetarian options, everyone can eat.",
+      "arabic": "جبت خيارات نباتية، الكل يقدر يأكل.",
+      "transliteration": "jib ikHTiyaarat nabATiyya, al-kull yaqdir ya’kul.",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-28T06:53:59.091904"
+    },
+    {
+      "english": "Let’s decorate the table together, quickly.",
+      "arabic": "خلّينا نزيّن الطاولة معًا بسرعة.",
+      "transliteration": "khallIina nuzayyin aT-TAWila ma‘an biSUR‘a.",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-28T06:53:59.091904"
+    },
+    {
+      "english": "Who’s ready for the cake cutting?",
+      "arabic": "من جاهز لتقطيع الكيك؟",
+      "transliteration": "man JAAhiz li-taqTii‘ al-kEIk?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-28T06:53:59.091904"
+    },
+    {
+      "english": "I need help with my workout plan",
+      "arabic": "أحتاج مساعدة في خطة تمريني",
+      "transliteration": "AHTAAJ musaa'ada fi KHATIT tamrini",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-28T06:53:59.091904"
+    },
+    {
+      "english": "What’s a good cool-down for muscles?",
+      "arabic": "ما أفضل تهدئة لتخفيف شد العضلات؟",
+      "transliteration": "MA AFDAL TAHDI'AH LITKHFIIF SHAD AL-'UDHULAAT",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-28T06:53:59.091904"
+    },
+    {
+      "english": "Can you show me the correct squat stance?",
+      "arabic": "هل يمكنك أن تُعلمني وضعية القرفصاء الصحيحة؟",
+      "transliteration": "HAL yumkinuka an tu'allimni WAD'iyat al-qarSafSaa AS-SHIHHA",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-28T06:53:59.091904"
+    },
+    {
+      "english": "Where are the pull-up bars?",
+      "arabic": "أين تجد عوارض العقلة؟",
+      "transliteration": "AYNA tajid 'awaariD AL-'UQLAH",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-28T06:53:59.091904"
+    },
+    {
+      "english": "How do I use the cable machine?",
+      "arabic": "كيف أستخدم جهاز الكابلات؟",
+      "transliteration": "KAYF asTakhDIM JIHAAZ al-kaabilaat",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-28T06:53:59.091904"
+    },
+    {
+      "english": "Is it safe to exercise with a sprain?",
+      "arabic": "هل من الآمن التمرن مع التواء؟",
+      "transliteration": "HAL min al-aaMaan at-TAMARRAN ma'a at-TOYYAA",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-28T06:53:59.091904"
+    },
+    {
+      "english": "I want a strength session, not cardio",
+      "arabic": "أريد حصة قوة، لا تمارين كارديو",
+      "transliteration": "URID HUSSA QWUA, la TAMARINE KAARDEEW",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-28T06:53:59.091904"
+    },
+    {
+      "english": "I make playlists for long drives.",
+      "arabic": "أصنع قوائم تشغيل للرحلات الطويلة.",
+      "transliteration": "aSnaAA qawaa'im Tashghil lil-riHalaat aT-tawii la.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-28T06:53:59.091904"
+    },
+    {
+      "english": "I learn new recipes from videos.",
+      "arabic": "أتعلّم وصفات جديدة من الفيديوهات.",
+      "transliteration": "a taallam wuSfaat jadeeda min al-fiidiyuhaat.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-28T06:53:59.091904"
+    },
+    {
+      "english": "I play guitar quietly in my room.",
+      "arabic": "أعزف الجيتار بهدوء في غرفتي.",
+      "transliteration": "aAAzif al-jitaar bihudoo' fi ghurfati.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-28T06:53:59.091904"
+    },
+    {
+      "english": "I journal one page when stressed.",
+      "arabic": "أكتب صفحة واحدة في يوم التوتر.",
+      "transliteration": "aktub SafHatan waHidatan fi yawm at-tawattur.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-28T06:53:59.091904"
+    },
+    {
+      "english": "I teach my friend basic Arabic.",
+      "arabic": "أدرّس صديقي أساسيات العربية.",
+      "transliteration": "uDarRis sadiiqi asaasiyyat al- arabiya.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-28T06:53:59.091904"
+    },
+    {
+      "english": "I go kayaking whenever I can.",
+      "arabic": "أذهب للتجديف بالكاياك كلما استطعت.",
+      "transliteration": "adh hab lit-tajdii f bil-ka yaak kulla ma istaT.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-28T06:53:59.091904"
+    },
+    {
+      "english": "I try baking muffins on rainy days.",
+      "arabic": "أجرّب خبز المافن في أيام المطر.",
+      "transliteration": "ajrriib khubz al-mafin fi ayy aam at-maTr.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-28T06:53:59.091904"
+    },
+    {
+      "english": "I just got a burst of laughter.",
+      "arabic": "لقد انفجر ضحكي للتو.",
+      "transliteration": "laqad infaJar DCHakI lAlaw.",
+      "category": "Joy",
+      "generated_at": "2026-12-28T06:53:59.091904"
+    },
+    {
+      "english": "My smile starts before I speak.",
+      "arabic": "تبتسم شفتاي قبل أن أتكلم.",
+      "transliteration": "tabtASimu SHafatay qabla an atakallam.",
+      "category": "Joy",
+      "generated_at": "2026-12-28T06:53:59.091904"
+    },
+    {
+      "english": "Something beautiful happened, and I noticed.",
+      "arabic": "حدث شيء جميل، وأنا لاحظت.",
+      "transliteration": "HadaTHa shay’un Jamil, wa anA laHazt.",
+      "category": "Joy",
+      "generated_at": "2026-12-28T06:53:59.091904"
+    },
+    {
+      "english": "I feel joy when I help.",
+      "arabic": "أفرح حين أساعد.",
+      "transliteration": "afraH Hina asaaid.",
+      "category": "Joy",
+      "generated_at": "2026-12-28T06:53:59.091904"
+    },
+    {
+      "english": "Even my walk feels celebratory.",
+      "arabic": "حتى مشيتي اليوم فيها احتفال.",
+      "transliteration": "Hatta mayshIy alyawm fIha iHtiFaal.",
+      "category": "Joy",
+      "generated_at": "2026-12-28T06:53:59.091904"
+    },
+    {
+      "english": "Gratitude is turning into real joy.",
+      "arabic": "الامتنان يتحول إلى فرح حقيقي.",
+      "transliteration": "al-imtinAN yataHawwalu ilA farH haqIqi.",
+      "category": "Joy",
+      "generated_at": "2026-12-28T06:53:59.091904"
+    },
+    {
+      "english": "My body feels light, not just my mind.",
+      "arabic": "جسمي خفيف، ليس عقلي فقط.",
+      "transliteration": "jasmi khaFIF, laysa aqli faqat.",
+      "category": "Joy",
+      "generated_at": "2026-12-28T06:53:59.091904"
+    },
+    {
+      "english": "You celebrate my wins, big or small.",
+      "arabic": "تحتفل بإنجازاتي، كبيرها وصغيرها.",
+      "transliteration": "taHafilu bi-injāzātī, kabīruhā wa ṣaghīruhā.",
+      "category": "Friendship",
+      "generated_at": "2026-12-28T06:53:59.091904"
+    },
+    {
+      "english": "We argue fair, then laugh again.",
+      "arabic": "نتجادل بنزاهة، ثم نضحك من جديد.",
+      "transliteration": "natajādalu binzāha, thumma naḍḥaku min jadīd.",
+      "category": "Friendship",
+      "generated_at": "2026-12-28T06:53:59.091904"
+    },
+    {
+      "english": "You check on me when things change.",
+      "arabic": "تسأل عني لما تتغيّر الأمور.",
+      "transliteration": "tas’al ʿannī lammā tata ghayyir al-umūr.",
+      "category": "Friendship",
+      "generated_at": "2026-12-28T06:53:59.091904"
+    },
+    {
+      "english": "You mean what you say to me.",
+      "arabic": "أنت تقصد ما تقول لي فعلًا.",
+      "transliteration": "anta taqṣid mā taqūlu lī faʿlan.",
+      "category": "Friendship",
+      "generated_at": "2026-12-28T06:53:59.091904"
+    },
+    {
+      "english": "You stand by me, no drama.",
+      "arabic": "تقف معي، بدون دراما.",
+      "transliteration": "taqif maʿī, bidūn dramā.",
+      "category": "Friendship",
+      "generated_at": "2026-12-28T06:53:59.091904"
+    },
+    {
+      "english": "Thanks for calling me out gently.",
+      "arabic": "شكرًا لأنك تنبّهني بلطف.",
+      "transliteration": "shukran liʾannaka tunabbi-hanā bilLuṭf.",
+      "category": "Friendship",
+      "generated_at": "2026-12-28T06:53:59.091904"
+    },
+    {
+      "english": "You text back with kindness, always.",
+      "arabic": "ترد برسالة مليانة لطف، دائمًا.",
+      "transliteration": "tard bi-risāla milāna luṭf, dāʾiman.",
+      "category": "Friendship",
+      "generated_at": "2026-12-28T06:53:59.091904"
+    },
+    {
+      "english": "This is really thoughtful of you.",
+      "arabic": "هذا لطيف جدًا منك.",
+      "transliteration": "Hādhā laTīf jiddan minka.",
+      "category": "Kindness",
+      "generated_at": "2026-12-28T06:53:59.091904"
+    },
+    {
+      "english": "I’ll remember your care.",
+      "arabic": "سأظل أذكر لطفك.",
+      "transliteration": "Sa’adhill uDhkur luTfak.",
+      "category": "Kindness",
+      "generated_at": "2026-12-28T06:53:59.091904"
+    },
+    {
+      "english": "You made my day lighter.",
+      "arabic": "خفّفتَ عنّي يومي.",
+      "transliteration": "Khaf-fat an-nī yawmī.",
+      "category": "Kindness",
+      "generated_at": "2026-12-28T06:53:59.091904"
+    },
+    {
+      "english": "Here, take this—on me.",
+      "arabic": "تفضل، خُذ هذا عنّي.",
+      "transliteration": "Tafaddal, Khudh hādhā ʿannī.",
+      "category": "Kindness",
+      "generated_at": "2026-12-28T06:53:59.091904"
+    },
+    {
+      "english": "I’m glad you checked in.",
+      "arabic": "يسعدني أنك سألت عني.",
+      "transliteration": "Yasʿudunī annaka sā’alt ʿannī.",
+      "category": "Kindness",
+      "generated_at": "2026-12-28T06:53:59.091904"
+    },
+    {
+      "english": "No need to explain everything.",
+      "arabic": "لا تحتاج تشرح كل شيء.",
+      "transliteration": "Lā taHtāj tusharH kulla shay’.",
+      "category": "Kindness",
+      "generated_at": "2026-12-28T06:53:59.091904"
+    },
+    {
+      "english": "I respect your boundaries, truly.",
+      "arabic": "أنا أقدّر حدودك، حقًا.",
+      "transliteration": "Anā uqaddir huDūdak, haqqan.",
+      "category": "Kindness",
+      "generated_at": "2026-12-28T06:53:59.091904"
+    },
+    {
+      "english": "I turn today into my evidence.",
+      "arabic": "حوّلت اليوم إلى دليلٍ على نفسي.",
+      "transliteration": "Haw-wal-tu al-Yawm ilaa DA-lil-in ʿalaa nafs-i.",
+      "category": "Purpose",
+      "generated_at": "2026-12-28T06:53:59.091904"
+    },
+    {
+      "english": "My goal has my back, today.",
+      "arabic": "هدفي يقف معي اليوم.",
+      "transliteration": "HA-dfi yaqif meʿi-ya al-Yawm.",
+      "category": "Purpose",
+      "generated_at": "2026-12-28T06:53:59.091904"
+    },
+    {
+      "english": "I start small, but I start.",
+      "arabic": "أبدأ بشيء صغير، لكن أبدأ.",
+      "transliteration": "U-Bda bi-shay’in siGH-irr, laakin U-Bda.",
+      "category": "Purpose",
+      "generated_at": "2026-12-28T06:53:59.091904"
+    },
+    {
+      "english": "I act like I mean it.",
+      "arabic": "أتصرّف كما لو أني أقصد.",
+      "transliteration": "A-taṣarrra-f kamaa law ʾanni ʾaqṣid.",
+      "category": "Purpose",
+      "generated_at": "2026-12-28T06:53:59.091904"
+    },
+    {
+      "english": "I let purpose set my pace.",
+      "arabic": "أترك الهدف يحدّد إيقاعي.",
+      "transliteration": "ʾATRUK al-Ha-daaf yaH-did ʾii-qa-ʿi.",
+      "category": "Purpose",
+      "generated_at": "2026-12-28T06:53:59.091904"
+    },
+    {
+      "english": "I name my aim, then move.",
+      "arabic": "أسمي هدفي، ثم أتحرّك.",
+      "transliteration": "ʾusam-mi ha-da-fi, thumma a-taHarrak.",
+      "category": "Purpose",
+      "generated_at": "2026-12-28T06:53:59.091904"
+    },
+    {
+      "english": "I make space for the work.",
+      "arabic": "أخلي وقتًا للشيء الذي أحتاجه.",
+      "transliteration": "ʾAKH-li waq-tan li-l-shay’ alladhi ʾaH-taaju-h.",
+      "category": "Purpose",
+      "generated_at": "2026-12-28T06:53:59.091904"
     }
   ],
-  "last_updated": "2026-12-27T05:57:56.847084"
+  "last_updated": "2026-12-28T06:53:59.091904"
 }
