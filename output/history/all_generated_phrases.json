@@ -100111,7 +100111,399 @@
       "transliteration": "ʾAKH-li waq-tan li-l-shay’ alladhi ʾaH-taaju-h.",
       "category": "Purpose",
       "generated_at": "2026-12-28T06:53:59.091904"
+    },
+    {
+      "english": "I let silence cool my mind.",
+      "arabic": "أُتيحُ لِلسُّكون أن يُبرِّدَ ذهني.",
+      "transliteration": "Uṭīḥu li-s suko an yubarrida dhihni.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-29T07:21:43.141210"
+    },
+    {
+      "english": "Today I choose one brave boundary.",
+      "arabic": "اليوم أختارُ حدودًا شجاعة واحدة.",
+      "transliteration": "Al-yawm akhtār ḥudūdan shajāʿah wāḥidah.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-29T07:21:43.141210"
+    },
+    {
+      "english": "I turn discomfort into useful feedback.",
+      "arabic": "أحوِّلُ الانزعاجَ إلى ملاحظاتٍ نافعة.",
+      "transliteration": "Aḥawwilu al-inziʿāj ilā ma'lūmāt nāfiʿah.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-29T07:21:43.141210"
+    },
+    {
+      "english": "I drink water, then feel my body.",
+      "arabic": "أشربُ الماء، ثم أستمعُ إلى جسدي.",
+      "transliteration": "Ashrab al-māʾ, thumma astamiʿ ilā jasadī.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-29T07:21:43.141210"
+    },
+    {
+      "english": "I forgive fast, and move forward.",
+      "arabic": "أسامحُ بسرعة، ثم أمضي للأمام.",
+      "transliteration": "A sāmiḥu bisurʿah, thumma amḍī lil-ʾamām.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-29T07:21:43.141210"
+    },
+    {
+      "english": "I ask for help before I sink.",
+      "arabic": "أطلُبُ المساعدة قبل أن أغرق.",
+      "transliteration": "Aṭlub al-masāʿadah qabla an aghriq.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-29T07:21:43.141210"
+    },
+    {
+      "english": "I unclench my jaw, relax now.",
+      "arabic": "أرخِي فكّي، استرخي الآن.",
+      "transliteration": "Arkhī fikki, istrakhī al-ʾān.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-29T07:21:43.141210"
+    },
+    {
+      "english": "How much is breakfast per person?",
+      "arabic": "كم سعر الفطور لكل شخص؟",
+      "transliteration": "Kam SA'R AlfuTUR Likul SHakhS?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-29T07:21:43.141210"
+    },
+    {
+      "english": "What time does check-out start?",
+      "arabic": "متى يبدأ وقت تسجيل الخروج؟",
+      "transliteration": "Mata yabda waQt tasjil alkhuruj?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-29T07:21:43.141210"
+    },
+    {
+      "english": "Can I park my car overnight?",
+      "arabic": "هل يمكنني ترك سيارتي طوال الليل؟",
+      "transliteration": "Hal yumkinuni tarak sayyAratI tuwal al-layl?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-29T07:21:43.141210"
+    },
+    {
+      "english": "Do you have a shuttle to the airport?",
+      "arabic": "هل لديكم خدمة نقل إلى المطار؟",
+      "transliteration": "Hal ladaykum khidmat naql ilA almiTAR?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-29T07:21:43.141210"
+    },
+    {
+      "english": "Can I get a late morning breakfast?",
+      "arabic": "هل يمكنني الفطور في وقت متأخر صباحًا؟",
+      "transliteration": "Hal yumkinuni alfuTUR fi waQt muta'akhkhir sabaHAn?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-29T07:21:43.141210"
+    },
+    {
+      "english": "Do rooms have blackout curtains?",
+      "arabic": "هل توجد ستائر تعتيم في الغرف؟",
+      "transliteration": "Hal tawjad satA'ir ta'tiim fi al-ghuraf?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-29T07:21:43.141210"
+    },
+    {
+      "english": "Is there a quiet area for working?",
+      "arabic": "هل توجد زاوية هادئة للعمل؟",
+      "transliteration": "Hal tawjad zAwiyat hAdiyah lil'aml?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-29T07:21:43.141210"
+    },
+    {
+      "english": "Let’s laugh together, just us.",
+      "arabic": "خلّينا نضحك سوا، إحنا بس.",
+      "transliteration": "khallīnā nadhḥak suwwā, iḥnā .",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-29T07:21:43.141210"
+    },
+    {
+      "english": "I’m curious about your weekend plans.",
+      "arabic": "أنا فضولي أعرف خططك ليوم النهاية الأسبوع.",
+      "transliteration": "ana fadhūlī aʿraf khuṭūṭak li-yawm an-nihāyat as-sabt.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-29T07:21:43.141210"
+    },
+    {
+      "english": "Pick a place, I’ll follow your lead.",
+      "arabic": "اختار المكان، وأنا أمشي معك.",
+      "transliteration": "ikhtār al-makān, wa-anā amshī maʿak.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-29T07:21:43.141210"
+    },
+    {
+      "english": "Tell me what you’re passionate about.",
+      "arabic": "احكِ لي عن الشيء اللي أنت شغوف به.",
+      "transliteration": "aḥkī lī ʿan a-shay’ alladhī anta shaghūf bihi.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-29T07:21:43.141210"
+    },
+    {
+      "english": "I like your smile, it lights up.",
+      "arabic": "بعجبني ابتسامتك، تنوّر المكان.",
+      "transliteration": "biʿjibnī ibtisāmatak, tunawwir al-makān.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-29T07:21:43.141210"
+    },
+    {
+      "english": "Want a cozy coffee date this week?",
+      "arabic": "بتحبّوا قهوة هادية هذا الأسبوع؟",
+      "transliteration": "bitḥibbū qahwa hādiya hādhā as-’usbūʿ?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-29T07:21:43.141210"
+    },
+    {
+      "english": "Let’s walk and talk, no rush.",
+      "arabic": "نمشي ونتكلم، من غير استعجال.",
+      "transliteration": "namshī wa-natakallam, min ghayr istiʿjāl.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-29T07:21:43.141210"
+    },
+    {
+      "english": "I forgive, but I won’t relive it.",
+      "arabic": "أغفِر، لكنني لن أُعيدَ تذكُره.",
+      "transliteration": "ughfir, lakinni lan ua tadhkurah.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-29T07:21:43.141210"
+    },
+    {
+      "english": "Mercy today, not scorekeeping.",
+      "arabic": "الرَّحمة اليوم، لا حسابات.",
+      "transliteration": "ar-rahma alyawm, la hisabat.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-29T07:21:43.141210"
+    },
+    {
+      "english": "Let my silence be gentle, not cold.",
+      "arabic": "لتَكُن سكوُتي رقيقًا، لا باردًا.",
+      "transliteration": "liyakun sakooti raqeeqan, la baardan.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-29T07:21:43.141210"
+    },
+    {
+      "english": "I forgive, and I let distance help.",
+      "arabic": "أغفِر، ودَعْ المَسافةَ تُعينُني.",
+      "transliteration": "ughfir, wa da' al-masafa tu'einuni.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-29T07:21:43.141210"
+    },
+    {
+      "english": "I forgive, and I keep my dignity.",
+      "arabic": "أغفِر، وأحفظُ كرامتي.",
+      "transliteration": "ughfir, wa ahfazu karamat i.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-29T07:21:43.141210"
+    },
+    {
+      "english": "Today I release blame, not my standards.",
+      "arabic": "اليوم أتركُ اللَّوم، لا معاييري.",
+      "transliteration": "alyawm atruku al-lawm, la ma'aayir i.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-29T07:21:43.141210"
+    },
+    {
+      "english": "I forgive, then I move with wisdom.",
+      "arabic": "أغفِر، ثم أمضي بحِكمة.",
+      "transliteration": "ughfir, thumma amdee bi-hikmah.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-29T07:21:43.141210"
+    },
+    {
+      "english": "I hold steady, even under pressure.",
+      "arabic": "أَظَلُّ ثابِتًا، حتّى تَحتَ الضَّغطِ.",
+      "transliteration": "AZLU THABITAN, hatta TAHTA D-DHghT.",
+      "category": "Confidence",
+      "generated_at": "2026-12-29T07:21:43.141210"
+    },
+    {
+      "english": "I ask for what I truly need.",
+      "arabic": "أَطْلُبُ ما أَحْتاجُهُ بِصِدق.",
+      "transliteration": "AT LUBU ma aH TAGHU bISDiQ.",
+      "category": "Confidence",
+      "generated_at": "2026-12-29T07:21:43.141210"
+    },
+    {
+      "english": "My confidence is louder than fear.",
+      "arabic": "ثِقتي أَعْلَى مِن الخَوف.",
+      "transliteration": "THIQATI aA LA min al-KHawf.",
+      "category": "Confidence",
+      "generated_at": "2026-12-29T07:21:43.141210"
+    },
+    {
+      "english": "I can pause before I answer.",
+      "arabic": "أَستطيعُ أَن أَتَوقَّفَ قَبْلَ ما أُجيب.",
+      "transliteration": "ASTATi'u an atawwaqafa qabla ma ujib.",
+      "category": "Confidence",
+      "generated_at": "2026-12-29T07:21:43.141210"
+    },
+    {
+      "english": "I keep going when it feels messy.",
+      "arabic": "أُكمِلُ حتّى لو كان كلُّ شيءٍ مُبْعثَرًا.",
+      "transliteration": "UKMILU hatta law kana kullu shay'in mubaththaran.",
+      "category": "Confidence",
+      "generated_at": "2026-12-29T07:21:43.141210"
+    },
+    {
+      "english": "I trust my effort, not perfection.",
+      "arabic": "أُؤمِنُ بِجُهدي، لا بِالكَمال.",
+      "transliteration": "UMiNU bi JUHDI, la bil-Kamal.",
+      "category": "Confidence",
+      "generated_at": "2026-12-29T07:21:43.141210"
+    },
+    {
+      "english": "I set a plan and follow it.",
+      "arabic": "أُحدِّدُ خُطَّةً وأَلتَزِمُ بها.",
+      "transliteration": "UHaddidu KHUTTatan wa altazimu biha.",
+      "category": "Confidence",
+      "generated_at": "2026-12-29T07:21:43.141210"
+    },
+    {
+      "english": "Hi, are you available to speak?",
+      "arabic": "مرحبًا، هل أنت متاح للتحدث؟",
+      "transliteration": "MarHaban, hal anta mutaH bi ttahaduth?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-29T07:21:43.141210"
+    },
+    {
+      "english": "I’ll call you in ten minutes.",
+      "arabic": "سأتصل بك بعد عشر دقائق.",
+      "transliteration": "Sa-attasil bika ba‘da ‘ashr daqaiq",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-29T07:21:43.141210"
+    },
+    {
+      "english": "Please answer when you get this.",
+      "arabic": "من فضلك، أجب عندما تستلم هذه الرسالة.",
+      "transliteration": "Min faDlik, ujib ‘indama tastalim hadhihi ar-risala",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-29T07:21:43.141210"
+    },
+    {
+      "english": "I tried calling, it went to voicemail.",
+      "arabic": "حاولت الاتصال، لكنه وصل إلى البريد الصوتي.",
+      "transliteration": "Hawalt at-tiSal, lakin-ne wasal ila al-bariid as-sawti",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-29T07:21:43.141210"
+    },
+    {
+      "english": "Did you receive my last message?",
+      "arabic": "هل استلمت رسالتي الأخيرة؟",
+      "transliteration": "Hal istalamt risalati al-aKhira?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-29T07:21:43.141210"
+    },
+    {
+      "english": "Let me know if you changed plans.",
+      "arabic": "أخبرني إذا تغيّرت خططك.",
+      "transliteration": "Akbirni idha taghayyarat khat-tak",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-29T07:21:43.141210"
+    },
+    {
+      "english": "I need a quick confirmation, please.",
+      "arabic": "أحتاج تأكيدًا سريعًا، من فضلك.",
+      "transliteration": "Ahtaj ta’kiidan saree‘an, min faDlik",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-29T07:21:43.141210"
+    },
+    {
+      "english": "I exhale worry, and invite ease.",
+      "arabic": "أزفِقُ القلقَ وأدعُ الراحةَ.",
+      "transliteration": "Azfiqu al-, wa ad‘u ar-raḥa.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-29T07:21:43.141210"
+    },
+    {
+      "english": "My inner world can heal at its pace.",
+      "arabic": "عالمي الداخلي يمكنه أن يَشفِي بوتيرته.",
+      "transliteration": "‘Ālamī ad-dākhilī yumkinuh an yashfī biīratih.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-29T07:21:43.141210"
+    },
+    {
+      "english": "I let silence do its work.",
+      "arabic": "أترك الصمتَ ليؤدّي عمله.",
+      "transliteration": "Uatruk as-ṣamt liu’addī ‘amalah.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-29T07:21:43.141210"
+    },
+    {
+      "english": "I choose calm before I speak.",
+      "arabic": "أختار الهدوء قبل أن أتكلم.",
+      "transliteration": "Akh-tār al-hudū’ qabl an atakallam.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-29T07:21:43.141210"
+    },
+    {
+      "english": "I listen inward, not outward.",
+      "arabic": "أستمع إلى الداخل أكثر من الخارج.",
+      "transliteration": "Astami‘ ilā ad-dākhil akthar min al-khārij.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-29T07:21:43.141210"
+    },
+    {
+      "english": "I unclench my eyes, not just my body.",
+      "arabic": "أرخِي عينيَّ كما أرخِي جسدي.",
+      "transliteration": "Uī ‘aynayya kamā urakhī jasadī.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-29T07:21:43.141210"
+    },
+    {
+      "english": "Slow thoughts, soft heart, steady breathing.",
+      "arabic": "أفكارٌ بطيئة، وقلبٌ رقيق، ونَفَسٌ ثابت.",
+      "transliteration": "Afkārun baṭī’ah, wa qalbun raqīq, wa nafasun thābit.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-29T07:21:43.141210"
+    },
+    {
+      "english": "I breathe, then I let it work.",
+      "arabic": "أتنفّس، ثم أدعُه يعمل بهدوء.",
+      "transliteration": "atnaffas, thumma ad‘uh ya‘mal bihudoo‘",
+      "category": "Patience",
+      "generated_at": "2026-12-29T07:21:43.141210"
+    },
+    {
+      "english": "I wait, but I keep my dignity.",
+      "arabic": "أنتظر، لكن أحافظ على كرامتي.",
+      "transliteration": "antaẓir, laakin ahafẓu ‘ala karamti",
+      "category": "Patience",
+      "generated_at": "2026-12-29T07:21:43.141210"
+    },
+    {
+      "english": "No blame, just steady patience.",
+      "arabic": "لا لوم، فقط صبر ثابت.",
+      "transliteration": "la lawm, faqaṭ ṣabr thaa bit",
+      "category": "Patience",
+      "generated_at": "2026-12-29T07:21:43.141210"
+    },
+    {
+      "english": "I hold back my urge to react.",
+      "arabic": "أكبح رغبتي في الردّ فورًا.",
+      "transliteration": "akbih raghbati fi ar-radd fooraan",
+      "category": "Patience",
+      "generated_at": "2026-12-29T07:21:43.141210"
+    },
+    {
+      "english": "I listen fully before I decide.",
+      "arabic": "أستمع جيدًا قبل أن أقرر.",
+      "transliteration": "astami‘ jayyidan qabl an uqarrir",
+      "category": "Patience",
+      "generated_at": "2026-12-29T07:21:43.141210"
+    },
+    {
+      "english": "Calm now, answers later.",
+      "arabic": "الهدوء الآن، والإجابات لاحقًا.",
+      "transliteration": "al-hudoo’ al-aan, wa al-ijabat lahiqan",
+      "category": "Patience",
+      "generated_at": "2026-12-29T07:21:43.141210"
+    },
+    {
+      "english": "I can pause without losing momentum.",
+      "arabic": "أستطيع أن أتوقّف دون أن أفقد الزخم.",
+      "transliteration": "astaṭee‘ an atawaqqaf doon an afqid az-zakham",
+      "category": "Patience",
+      "generated_at": "2026-12-29T07:21:43.141210"
     }
   ],
-  "last_updated": "2026-12-28T06:53:59.091904"
+  "last_updated": "2026-12-29T07:21:43.141210"
 }
