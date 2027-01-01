@@ -1671,7 +1671,39 @@
     {
       "category": "Ordering Food & Dining",
       "date": "2026-12-31"
+    },
+    {
+      "category": "Growth",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Work & Office",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Shopping & Prices",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Self Improvement",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Weather & Small Talk",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Making Plans",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Strength",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Gratitude",
+      "date": "2027-01-01"
     }
   ],
-  "last_updated": "2026-12-31T06:43:11.983393"
+  "last_updated": "2027-01-01T07:10:03.198376"
 }

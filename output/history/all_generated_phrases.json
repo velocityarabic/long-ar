@@ -101287,7 +101287,399 @@
       "transliteration": "Sa'ākhudh qahwah baʿda wajbatī.",
       "category": "Ordering Food & Dining",
       "generated_at": "2026-12-31T06:43:11.912821"
+    },
+    {
+      "english": "I grow by reading with curiosity",
+      "arabic": "أَنموّ عندما أقرأ بفضولٍ",
+      "transliteration": "ANMO'u eIndama aqra'u bi FUDUL",
+      "category": "Growth",
+      "generated_at": "2027-01-01T07:10:03.149835"
+    },
+    {
+      "english": "I practice saying it in the moment",
+      "arabic": "أُدَرِّبُ نفسي أن أقولها فورًا",
+      "transliteration": "UdarriBu nafsi an aqooluHa FOORAN",
+      "category": "Growth",
+      "generated_at": "2027-01-01T07:10:03.149835"
+    },
+    {
+      "english": "My progress shows up in small choices",
+      "arabic": "تقدّمي يظهر في اختيارات صغيرة",
+      "transliteration": "TAQADDUMi YUZHiR fi ikhtiyarat SA GHEERA",
+      "category": "Growth",
+      "generated_at": "2027-01-01T07:10:03.149835"
+    },
+    {
+      "english": "I grow when I switch methods",
+      "arabic": "أَنموّ حين أغيّر طريقتي",
+      "transliteration": "ANMO'u HINa agHayiru TARIQATI",
+      "category": "Growth",
+      "generated_at": "2027-01-01T07:10:03.149835"
+    },
+    {
+      "english": "Today I learn a phrase for ordering",
+      "arabic": "اليوم تعلّمت جملة للطلب",
+      "transliteration": "ALYAWM ta'allamtu JUMla lilTALAB",
+      "category": "Growth",
+      "generated_at": "2027-01-01T07:10:03.149835"
+    },
+    {
+      "english": "I speak slower, but I keep going",
+      "arabic": "أبطئ الكلام، لكني أكمل",
+      "transliteration": "UBTI'K KALAMA, lAkinni ukmil",
+      "category": "Growth",
+      "generated_at": "2027-01-01T07:10:03.149835"
+    },
+    {
+      "english": "I ask one follow-up question",
+      "arabic": "أسأل سؤال متابعة واحدًا",
+      "transliteration": "AS'al su'AL mutABA'a wahidan",
+      "category": "Growth",
+      "generated_at": "2027-01-01T07:10:03.149835"
+    },
+    {
+      "english": "Where is the conference room key?",
+      "arabic": "أين مفتاح غرفة الاجتماعات؟",
+      "transliteration": "Ayna miftaah ghurfat al-ijtimaat?",
+      "category": "Work & Office",
+      "generated_at": "2027-01-01T07:10:03.149835"
+    },
+    {
+      "english": "I need to book a workstation.",
+      "arabic": "أحتاج لحجز محطة عمل.",
+      "transliteration": "Ahtaj lijuz min mahattat 3amal",
+      "category": "Work & Office",
+      "generated_at": "2027-01-01T07:10:03.149835"
+    },
+    {
+      "english": "Can you fix my login issue?",
+      "arabic": "هل يمكنك حل مشكلة تسجيل الدخول؟",
+      "transliteration": "Hal yumkinuka hal musykilat tasjil ad-dukhul?",
+      "category": "Work & Office",
+      "generated_at": "2027-01-01T07:10:03.149835"
+    },
+    {
+      "english": "The printer is jammed again.",
+      "arabic": "الطابعة عالقة مرة أخرى.",
+      "transliteration": "At-taabi3a 3aliqa marra ukhraa",
+      "category": "Work & Office",
+      "generated_at": "2027-01-01T07:10:03.149835"
+    },
+    {
+      "english": "Could you reserve me a desk?",
+      "arabic": "هل يمكنك حجز مكتب لي؟",
+      "transliteration": "Hal yumkinuka hijaz maktab li?",
+      "category": "Work & Office",
+      "generated_at": "2027-01-01T07:10:03.149835"
+    },
+    {
+      "english": "I’m on my way to the office.",
+      "arabic": "أنا في طريقي إلى المكتب.",
+      "transliteration": "Ana fi tariqi ila al-maktab",
+      "category": "Work & Office",
+      "generated_at": "2027-01-01T07:10:03.149835"
+    },
+    {
+      "english": "Who manages building access here?",
+      "arabic": "من يدير صلاحيات دخول المبنى هنا؟",
+      "transliteration": "Man yudiir salahiyyat dukhul al-mubna huna?",
+      "category": "Work & Office",
+      "generated_at": "2027-01-01T07:10:03.149835"
+    },
+    {
+      "english": "Are there extra fees here?",
+      "arabic": "هل توجد رسوم إضافية هنا؟",
+      "transliteration": "hal tajid wujood rasoom iDAFIya hunA?",
+      "category": "Shopping & Prices",
+      "generated_at": "2027-01-01T07:10:03.149835"
+    },
+    {
+      "english": "Do you include free bags?",
+      "arabic": "هل الحقيبة مجانية؟",
+      "transliteration": "hal al-hiqiba majAniyah?",
+      "category": "Shopping & Prices",
+      "generated_at": "2027-01-01T07:10:03.149835"
+    },
+    {
+      "english": "Can I get it gift-wrapped?",
+      "arabic": "هل يمكن تغليفه كهدية؟",
+      "transliteration": "hal yumkin taghlifah ka-hadiyya?",
+      "category": "Shopping & Prices",
+      "generated_at": "2027-01-01T07:10:03.149835"
+    },
+    {
+      "english": "How much is shipping today?",
+      "arabic": "كم تكلفة الشحن اليوم؟",
+      "transliteration": "kam taklifat ash-shahn al-yawm?",
+      "category": "Shopping & Prices",
+      "generated_at": "2027-01-01T07:10:03.149835"
+    },
+    {
+      "english": "Is there a student ID needed?",
+      "arabic": "هل يلزم إثبات الطالب؟",
+      "transliteration": "hal yalzam ithbat at-tTaalib?",
+      "category": "Shopping & Prices",
+      "generated_at": "2027-01-01T07:10:03.149835"
+    },
+    {
+      "english": "Can I pay at the counter?",
+      "arabic": "هل الدفع عند الكاشير؟",
+      "transliteration": "hal ad-daf' 'inda al-kAshir?",
+      "category": "Shopping & Prices",
+      "generated_at": "2027-01-01T07:10:03.149835"
+    },
+    {
+      "english": "Is the price valid today only?",
+      "arabic": "هل السعر ساري اليوم فقط؟",
+      "transliteration": "hal as-s'r sAriy al-yawm faqat?",
+      "category": "Shopping & Prices",
+      "generated_at": "2027-01-01T07:10:03.149835"
+    },
+    {
+      "english": "I name my value, then act.",
+      "arabic": "أسمّي قيمتي، ثم أتصرف.",
+      "transliteration": "usammii qeemati, thumma atasarraf.",
+      "category": "Self Improvement",
+      "generated_at": "2027-01-01T07:10:03.149835"
+    },
+    {
+      "english": "I end the task, not the day.",
+      "arabic": "أنهي المهمة، لا اليوم.",
+      "transliteration": "an'hii al-muhimmah, la al-yawm.",
+      "category": "Self Improvement",
+      "generated_at": "2027-01-01T07:10:03.149835"
+    },
+    {
+      "english": "I ask, what’s the next kind step?",
+      "arabic": "أسأل نفسي، ما هي الخطوة اللطيفة التالية؟",
+      "transliteration": "as'al nafsi, maa hiya al-khuttoh al-lateefah at-taliya?",
+      "category": "Self Improvement",
+      "generated_at": "2027-01-01T07:10:03.149835"
+    },
+    {
+      "english": "I keep promises to myself daily.",
+      "arabic": "أحافظ على وعودي لنفسي يوميًا.",
+      "transliteration": "aHafizu 'alaa wu'oodi linafsii yawmiyyan.",
+      "category": "Self Improvement",
+      "generated_at": "2027-01-01T07:10:03.149835"
+    },
+    {
+      "english": "I quiet my mind, then focus.",
+      "arabic": "أهدّئ عقلي، ثم أركّز.",
+      "transliteration": "uhaddii 'aqli, thumma uurakkiz.",
+      "category": "Self Improvement",
+      "generated_at": "2027-01-01T07:10:03.149835"
+    },
+    {
+      "english": "I do it badly, then improve.",
+      "arabic": "أفعله بشكل سيئ، ثم أُحسّنه.",
+      "transliteration": "a'f'alah bishakl sayyi', thumma uHassinu.",
+      "category": "Self Improvement",
+      "generated_at": "2027-01-01T07:10:03.149835"
+    },
+    {
+      "english": "I turn guilt into learning, gently.",
+      "arabic": "حوّلتُ الذنب إلى تعلّم، بلطف.",
+      "transliteration": "Hawwaltu ad-dhanb ilaa ta'allum, bilutf.",
+      "category": "Self Improvement",
+      "generated_at": "2027-01-01T07:10:03.149835"
+    },
+    {
+      "english": "Morning sun is finally gentle.",
+      "arabic": "شمس الصباح لطيفة أخيرًا.",
+      "transliteration": "Shams as-sabāH laTīfa akhīran.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2027-01-01T07:10:03.149835"
+    },
+    {
+      "english": "Are we in a heatwave now?",
+      "arabic": "هل نحن الآن في موجة حر؟",
+      "transliteration": "Hal naHnu al-ān fī mawjat ḥar?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2027-01-01T07:10:03.149835"
+    },
+    {
+      "english": "This light breeze is cooling me.",
+      "arabic": "هذا النسيم الخفيف يبرّدني.",
+      "transliteration": "Hādhā an-nasīm al-khafīf yubarridunī.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2027-01-01T07:10:03.149835"
+    },
+    {
+      "english": "My phone says storms might hit.",
+      "arabic": "جهازي يقول إن عواصف قادمة.",
+      "transliteration": "Jihāzī yaqūl in aʿwāṣif qādima.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2027-01-01T07:10:03.149835"
+    },
+    {
+      "english": "The air is sharp, not cold.",
+      "arabic": "الهواء حادّ، لكنه ليس باردًا.",
+      "transliteration": "Al-hawā ḥādd, lākinnahu laysa bāridan.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2027-01-01T07:10:03.149835"
+    },
+    {
+      "english": "I can feel the pressure dropping.",
+      "arabic": "أحسّ أن الضغط ينخفض.",
+      "transliteration": "Aḥussu ann aḍ-ḍghaṭ yanḫafiḍ.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2027-01-01T07:10:03.149835"
+    },
+    {
+      "english": "Do you hear buzzing in the sky?",
+      "arabic": "هل تسمع طنين الطائرات في السماء؟",
+      "transliteration": "Hal tasmaʿ ṭanīn aṭ-ṭāʾirāt fī as-samāʾ?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2027-01-01T07:10:03.149835"
+    },
+    {
+      "english": "Let’s time-box each task, okay?",
+      "arabic": "لنحدّد وقتًا لكل مهمة، حسنًا؟",
+      "transliteration": "lNuhaddid waqtan likull mihma, HASANAN?",
+      "category": "Making Plans",
+      "generated_at": "2027-01-01T07:10:03.149835"
+    },
+    {
+      "english": "What are our realistic start steps?",
+      "arabic": "ما هي خطوات البداية الواقعية؟",
+      "transliteration": "ma hiya khuwaT ad-dIba yaqiiya?",
+      "category": "Making Plans",
+      "generated_at": "2027-01-01T07:10:03.149835"
+    },
+    {
+      "english": "We should reserve buffer time for delays.",
+      "arabic": "لنحجز وقتًا احتياطيًا للتأخيرات.",
+      "transliteration": "lanHajiz waqtan iHtiyaTiYan lita'khi.",
+      "category": "Making Plans",
+      "generated_at": "2027-01-01T07:10:03.149835"
+    },
+    {
+      "english": "Let’s choose the simplest path first.",
+      "arabic": "لنختَر الطريق الأبسط أولًا.",
+      "transliteration": "lankhtaar aT-Tariq al-abSaTa awalan.",
+      "category": "Making Plans",
+      "generated_at": "2027-01-01T07:10:03.149835"
+    },
+    {
+      "english": "Can we draft a plan for tonight?",
+      "arabic": "هل نستطيع أن نضع خطة الليلة؟",
+      "transliteration": "hal nastaTii'u an nawaDHa khTata al-layla?",
+      "category": "Making Plans",
+      "generated_at": "2027-01-01T07:10:03.149835"
+    },
+    {
+      "english": "Let’s check what’s already done.",
+      "arabic": "لنراجع ما الذي تم بالفعل.",
+      "transliteration": "lanraaji' ma alladhi tU'm bi alfa'El.",
+      "category": "Making Plans",
+      "generated_at": "2027-01-01T07:10:03.149835"
+    },
+    {
+      "english": "Which tasks must happen before noon?",
+      "arabic": "ما المهام التي يجب أن تكتمل قبل الظهر؟",
+      "transliteration": "ma al-miham allati yaJibu an taktamil qabla aD-Duhr?",
+      "category": "Making Plans",
+      "generated_at": "2027-01-01T07:10:03.149835"
+    },
+    {
+      "english": "I hold my ground, gently.",
+      "arabic": "أمسك موقفي بهدوء، دون قسوة.",
+      "transliteration": "amsiku mawqifi bihudu, duna qaswa",
+      "category": "Strength",
+      "generated_at": "2027-01-01T07:10:03.149835"
+    },
+    {
+      "english": "I can be scared and still act.",
+      "arabic": "أقدر أخاف، ومع ذلك أتحرك.",
+      "transliteration": "aqdar akhaf, wa ma‘a dhalik ataharrak",
+      "category": "Strength",
+      "generated_at": "2027-01-01T07:10:03.149835"
+    },
+    {
+      "english": "My limits protect my future.",
+      "arabic": "حدودي تحمي مستقبلي.",
+      "transliteration": "hududi tahmī mustaqbali",
+      "category": "Strength",
+      "generated_at": "2027-01-01T07:10:03.149835"
+    },
+    {
+      "english": "I speak up for myself today.",
+      "arabic": "أتكلم عن نفسي اليوم.",
+      "transliteration": "atakallam ‘an nafsi alyawm",
+      "category": "Strength",
+      "generated_at": "2027-01-01T07:10:03.149835"
+    },
+    {
+      "english": "I don’t need loud confidence.",
+      "arabic": "لا أحتاج ثقة عالية الصوت.",
+      "transliteration": "laa ahtaj thiqah ‘aliyah as-saut",
+      "category": "Strength",
+      "generated_at": "2027-01-01T07:10:03.149835"
+    },
+    {
+      "english": "I keep moving, even slowly.",
+      "arabic": "أستمر، حتى لو ببطء.",
+      "transliteration": "astamir, hatta law bbuttin",
+      "category": "Strength",
+      "generated_at": "2027-01-01T07:10:03.149835"
+    },
+    {
+      "english": "No one can steal my focus.",
+      "arabic": "لا أحد يأخذ تركيزي.",
+      "transliteration": "la ahad ya’khudh tarkizi",
+      "category": "Strength",
+      "generated_at": "2027-01-01T07:10:03.149835"
+    },
+    {
+      "english": "Thank you for handling it so smoothly.",
+      "arabic": "شكرًا لأنك تعاملت مع كل شيء بسلاسة.",
+      "transliteration": "Shukran liʾannaka taʿāyaltu maʿa kulla shayʾin bisalāsah.",
+      "category": "Gratitude",
+      "generated_at": "2027-01-01T07:10:03.149835"
+    },
+    {
+      "english": "I’m grateful you showed up for me.",
+      "arabic": "أنا ممتن لأنك حضرت من أجلي.",
+      "transliteration": "Ana mumtinn liʾannaka hadharta min ajli.",
+      "category": "Gratitude",
+      "generated_at": "2027-01-01T07:10:03.149835"
+    },
+    {
+      "english": "Thanks for your real help, not just talk.",
+      "arabic": "شكرًا لمساعدتك الحقيقية، وليس مجرد كلام.",
+      "transliteration": "Shukran limusāʿadatika al-haqīqiyyah, walaysa mujarrad kalām.",
+      "category": "Gratitude",
+      "generated_at": "2027-01-01T07:10:03.149835"
+    },
+    {
+      "english": "I really appreciate your patience with me.",
+      "arabic": "أنا حقًا أقدّر صبرك معي.",
+      "transliteration": "Ana haqqan uqaddir sabrak maʿiya.",
+      "category": "Gratitude",
+      "generated_at": "2027-01-01T07:10:03.149835"
+    },
+    {
+      "english": "Your kindness kept me going today.",
+      "arabic": "لطفك خَلّاني أكمل اليوم.",
+      "transliteration": "Luṭfuk kllānī ukmil alyawm.",
+      "category": "Gratitude",
+      "generated_at": "2027-01-01T07:10:03.149835"
+    },
+    {
+      "english": "Thank you for making it easier for us.",
+      "arabic": "شكرًا لأنك جعلت الأمر أسهل علينا.",
+      "transliteration": "Shukran liʾannaka jaʿalt al-amr ashal ʿalaynā.",
+      "category": "Gratitude",
+      "generated_at": "2027-01-01T07:10:03.149835"
+    },
+    {
+      "english": "Thanks for giving me honest clarity.",
+      "arabic": "شكرًا لأنك أعطيتني وضوحًا صادقًا.",
+      "transliteration": "Shukran liʾannaka aʿṭaytanī wuḍūḥan ṣādiqan.",
+      "category": "Gratitude",
+      "generated_at": "2027-01-01T07:10:03.149835"
     }
   ],
-  "last_updated": "2026-12-31T06:43:11.912821"
+  "last_updated": "2027-01-01T07:10:03.149835"
 }
