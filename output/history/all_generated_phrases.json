@@ -101679,7 +101679,399 @@
       "transliteration": "Shukran liʾannaka aʿṭaytanī wuḍūḥan ṣādiqan.",
       "category": "Gratitude",
       "generated_at": "2027-01-01T07:10:03.149835"
+    },
+    {
+      "english": "I feel impressed by your focus.",
+      "arabic": "أنا معجب جدًا بتركيزك.",
+      "transliteration": "anā muʿjab jiddan bi-tar-kī-zik.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2027-01-02T06:41:34.797960"
+    },
+    {
+      "english": "My stomach drops when I hear that.",
+      "arabic": "يقشعر بدني، كلما سمعت هذا.",
+      "transliteration": "yaq-shaʿir badanī, kullamā samiʿtu hādhā.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2027-01-02T06:41:34.797960"
+    },
+    {
+      "english": "I feel safe when you speak gently.",
+      "arabic": "أحس بالأمان عندما تتكلم بلطف.",
+      "transliteration": "aḥ-su bi-l-ʾamān ʿindamā tatakallam bi-l-luṭf.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2027-01-02T06:41:34.797960"
+    },
+    {
+      "english": "I’m nervous, but I’m doing it anyway.",
+      "arabic": "أنا متوتر، لكني سأفعلها رغم ذلك.",
+      "transliteration": "anā mutaw-wir, lākini saʾafʿal-hā ra-gh-ma dhālika.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2027-01-02T06:41:34.797960"
+    },
+    {
+      "english": "Right now, I’m craving peace and silence.",
+      "arabic": "في هذه اللحظة، أشتاق للهدوء والسكوت.",
+      "transliteration": "fī hādhihi al-laḥẓa, ashtāq li-l-hudūʾ wa-s-sukūt.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2027-01-02T06:41:34.797960"
+    },
+    {
+      "english": "I feel relieved you noticed my effort.",
+      "arabic": "ارتحت لأنك لاحظت جهدي.",
+      "transliteration": "irtaḥ-t li-ʾan-nak lāḥaz-ta jahdī.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2027-01-02T06:41:34.797960"
+    },
+    {
+      "english": "I feel hurt, but I’ll stay respectful.",
+      "arabic": "جرحني كلامك، لكني سأظل محترمًا.",
+      "transliteration": "jar-aḥani kalāmuk, lākini saʾaz-əl muḥ-ta-ram-an.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2027-01-02T06:41:34.797960"
+    },
+    {
+      "english": "Do I need to print anything?",
+      "arabic": "هل أحتاج إلى طباعة أي شيء؟",
+      "transliteration": "Hal aḥtāju ilā ṭibā‘at ay shay’?",
+      "category": "Travel & Airport",
+      "generated_at": "2027-01-02T06:41:34.797960"
+    },
+    {
+      "english": "I lost my luggage, help me.",
+      "arabic": "لقد ضاع حَقيبتي، ساعدني من فضلك.",
+      "transliteration": "Laqad ḍā‘a ḥaqībatī, sā‘idnī min faḍlak.",
+      "category": "Travel & Airport",
+      "generated_at": "2027-01-02T06:41:34.797960"
+    },
+    {
+      "english": "What time does boarding actually start?",
+      "arabic": "في أي وقت يبدأ الصعود فعلاً؟",
+      "transliteration": "Fī ayy waqt yabda’ assu‘ūd fa‘lan?",
+      "category": "Travel & Airport",
+      "generated_at": "2027-01-02T06:41:34.797960"
+    },
+    {
+      "english": "Can I take a buggy for my bag?",
+      "arabic": "هل يمكنني استخدام عربة صغيرة للحقائب؟",
+      "transliteration": "Hal yumkinunī istikhdām ‘arabah ṣaghīrah lil-ḥaqā’ib?",
+      "category": "Travel & Airport",
+      "generated_at": "2027-01-02T06:41:34.797960"
+    },
+    {
+      "english": "Where are the restrooms near here?",
+      "arabic": "أين الحمّامات القريبة من هنا؟",
+      "transliteration": "Ayna al-ḥammāmāt al-qarībah min hunā?",
+      "category": "Travel & Airport",
+      "generated_at": "2027-01-02T06:41:34.797960"
+    },
+    {
+      "english": "Is there a pharmacy in the airport?",
+      "arabic": "هل يوجد صيدلية في المطار؟",
+      "transliteration": "Hal yūjad ṣaydaliyyah fī al-maṭār?",
+      "category": "Travel & Airport",
+      "generated_at": "2027-01-02T06:41:34.797960"
+    },
+    {
+      "english": "Do you have a lost and found desk?",
+      "arabic": "هل لديكم مكتب المفقودات والموجودات؟",
+      "transliteration": "Hal ladaykum maktab al-mafqūdāt wal-mawjūdāt?",
+      "category": "Travel & Airport",
+      "generated_at": "2027-01-02T06:41:34.797960"
+    },
+    {
+      "english": "I need a same-day prescription.",
+      "arabic": "أحتاج وصفة اليوم، من فضلك.",
+      "transliteration": "aHtāju wasaFah alyawm, min faDlik.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2027-01-02T06:41:34.797960"
+    },
+    {
+      "english": "Where is the pharmacy counter?",
+      "arabic": "وين كاونتر الصيدلية؟",
+      "transliteration": "wEn kaunter aS-Saydaliyya?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2027-01-02T06:41:34.797960"
+    },
+    {
+      "english": "Can I ask about interactions?",
+      "arabic": "هل ممكن أسأل عن التداخلات الدوائية؟",
+      "transliteration": "hal mumkin as'al 'an at-tadakhulāt ad-dawā'iyya?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2027-01-02T06:41:34.797960"
+    },
+    {
+      "english": "How many times per day?",
+      "arabic": "كم مرة في اليوم؟",
+      "transliteration": "kam marrah fi al-yawm?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2027-01-02T06:41:34.797960"
+    },
+    {
+      "english": "Can you help me set reminders?",
+      "arabic": "تقدر تساعدني أرتّب تذكيرات الدواء؟",
+      "transliteration": "taqdar tuSā'idunī art-t tib tadhkīrāt ad-dawā'?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2027-01-02T06:41:34.797960"
+    },
+    {
+      "english": "Is this safe for my age?",
+      "arabic": "هل هذا مناسب لعمري؟",
+      "transliteration": "hal hādhā munāsib li-'umrī?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2027-01-02T06:41:34.797960"
+    },
+    {
+      "english": "I’m allergic to penicillin.",
+      "arabic": "أنا عندي حساسية من البنسلين.",
+      "transliteration": "anā 'indī āssiyya min al-binsilīn.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2027-01-02T06:41:34.797960"
+    },
+    {
+      "english": "Which bus stop am I at?",
+      "arabic": "أي محطة حافلات أنا عندها؟",
+      "transliteration": "ay maHattat hAFiLAt anA ʿINdaHā",
+      "category": "Public Transportation",
+      "generated_at": "2027-01-02T06:41:34.797960"
+    },
+    {
+      "english": "Does this bus make airport stops?",
+      "arabic": "هل تتوقف هذه الحافلة في المطار؟",
+      "transliteration": "hal tatawaqqafu hādhihi l-HAfiLah fi l-maTAR",
+      "category": "Public Transportation",
+      "generated_at": "2027-01-02T06:41:34.797960"
+    },
+    {
+      "english": "Where is the ticket machine?",
+      "arabic": "أين ماكينة تذاكر السفر؟",
+      "transliteration": "ayn māKInat taDākiR as-safAR",
+      "category": "Public Transportation",
+      "generated_at": "2027-01-02T06:41:34.797960"
+    },
+    {
+      "english": "Can I buy tickets by card?",
+      "arabic": "هل أستطيع شراء التذاكر بالبطاقة؟",
+      "transliteration": "hal astaTiiʿ shuRAʾa ttaZākir bil-baTāQah",
+      "category": "Public Transportation",
+      "generated_at": "2027-01-02T06:41:34.797960"
+    },
+    {
+      "english": "Where do I find route maps?",
+      "arabic": "أين أجد خريطة الخطوط؟",
+      "transliteration": "ayn a jid KHUriTAt al-KhuTūT",
+      "category": "Public Transportation",
+      "generated_at": "2027-01-02T06:41:34.797960"
+    },
+    {
+      "english": "Can I refill my travel card here?",
+      "arabic": "هل يمكنني شحن بطاقة التنقل هنا؟",
+      "transliteration": "hal yumkinuni shanHn biTāqat at-tanQul hunā",
+      "category": "Public Transportation",
+      "generated_at": "2027-01-02T06:41:34.797960"
+    },
+    {
+      "english": "Is this the right line for downtown?",
+      "arabic": "هل هذا الخط مناسب للوسط؟",
+      "transliteration": "hal hādhā al-khaTT manāsib li-l-wisT",
+      "category": "Public Transportation",
+      "generated_at": "2027-01-02T06:41:34.797960"
+    },
+    {
+      "english": "Family first, always. Come in.",
+      "arabic": "العائلة أولًا دائمًا، تفضلوا ادخلوا.",
+      "transliteration": "al-‘a’ilah awwalan daa’iman, tafaddaloo idkhaloo.",
+      "category": "Family & Home",
+      "generated_at": "2027-01-02T06:41:34.797960"
+    },
+    {
+      "english": "I brought dinner for the family.",
+      "arabic": "جِبت العشاء للعائلة.",
+      "transliteration": "jibtu al-‘ishaa’ lil-‘a’ilah.",
+      "category": "Family & Home",
+      "generated_at": "2027-01-02T06:41:34.797960"
+    },
+    {
+      "english": "Wash hands, then dinner, please.",
+      "arabic": "اغسلوا أيديكم، ثم العشاء من فضلكم.",
+      "transliteration": "ighsiloo aydiykum, thumma al-‘ishaa’ min fadlakum.",
+      "category": "Family & Home",
+      "generated_at": "2027-01-02T06:41:34.797960"
+    },
+    {
+      "english": "Who locked the front gate?",
+      "arabic": "مَن أقفل بوابة البيت الأمامية؟",
+      "transliteration": "man aqfal bawaabat al-bayt al-‘amaamiyyah?",
+      "category": "Family & Home",
+      "generated_at": "2027-01-02T06:41:34.797960"
+    },
+    {
+      "english": "Let’s label the kids’ lunch boxes.",
+      "arabic": "خلّينا نكتب أسماء علب الغداء للأطفال.",
+      "transliteration": "khallina naktub asmaa’ ‘ilab al-ghadaa’ lil-atfaal.",
+      "category": "Family & Home",
+      "generated_at": "2027-01-02T06:41:34.797960"
+    },
+    {
+      "english": "The living room is getting cozy.",
+      "arabic": "صالة المعيشة صارت مريحة ودافئة.",
+      "transliteration": "saalatu al-ma’ishah saarat mureeHah wa daafee’ah.",
+      "category": "Family & Home",
+      "generated_at": "2027-01-02T06:41:34.797960"
+    },
+    {
+      "english": "I’ll fold blankets after breakfast.",
+      "arabic": "سأطوي البطانيات بعد الفطور.",
+      "transliteration": "sa’utawi al-bataaniyyat ba‘da al-fatoor.",
+      "category": "Family & Home",
+      "generated_at": "2027-01-02T06:41:34.797960"
+    },
+    {
+      "english": "Choose one brave thought, then act",
+      "arabic": "اختر فكرةً جريئة واحدة، ثم تحرّك",
+      "transliteration": "ikhtar fikratan jar’a wahida, thumma tahrak",
+      "category": "Inspiration",
+      "generated_at": "2027-01-02T06:41:34.797960"
+    },
+    {
+      "english": "Say yes to effort, again",
+      "arabic": "قل نعمًا للمحاولة، مرة أخرى",
+      "transliteration": "qul na‘man lil-muhawalah, marra ukhra",
+      "category": "Inspiration",
+      "generated_at": "2027-01-02T06:41:34.797960"
+    },
+    {
+      "english": "Turn everyday pressure into progress",
+      "arabic": "حوّل الضغط اليومي إلى تقدّم",
+      "transliteration": "hawwil ad-daghṭ ad-daywi ilā taqaddum",
+      "category": "Inspiration",
+      "generated_at": "2027-01-02T06:41:34.797960"
+    },
+    {
+      "english": "Let curiosity open the next door",
+      "arabic": "دعّ الفضول يفتح لك الباب التالي",
+      "transliteration": "da‘ al-ḍūl yaftahu laka al-bab at-tālī",
+      "category": "Inspiration",
+      "generated_at": "2027-01-02T06:41:34.797960"
+    },
+    {
+      "english": "Trust the lesson, not the fear",
+      "arabic": "ثق بالدرس، لا بالخوف",
+      "transliteration": "thuq bil-dars, lā bil-khawf",
+      "category": "Inspiration",
+      "generated_at": "2027-01-02T06:41:34.797960"
+    },
+    {
+      "english": "Write one line of hope today",
+      "arabic": "اكتب سطرًا واحدًا من الأمل اليوم",
+      "transliteration": "uktub san wāḥidan min al-amal al-yawm",
+      "category": "Inspiration",
+      "generated_at": "2027-01-02T06:41:34.797960"
+    },
+    {
+      "english": "Make room for wonder, quietly",
+      "arabic": "اصنع مساحةً للدهشة، بهدوء",
+      "transliteration": "iṣna‘ masāḥatan li-adh-dahshah, bihudū‘",
+      "category": "Inspiration",
+      "generated_at": "2027-01-02T06:41:34.797960"
+    },
+    {
+      "english": "Hope meets me, step by step",
+      "arabic": "الأمل يلقاني خطوة خطوة",
+      "transliteration": "al-amal yulaaqini khUṭwa khUṭwa",
+      "category": "Hope",
+      "generated_at": "2027-01-02T06:41:34.797960"
+    },
+    {
+      "english": "I choose hope, even if messy",
+      "arabic": "أختار الأمل، حتى لو كان كل شيء فوضى",
+      "transliteration": "aḫtaaru al-amal, ḥattaa law kaana kulla shay fawḍaa",
+      "category": "Hope",
+      "generated_at": "2027-01-02T06:41:34.797960"
+    },
+    {
+      "english": "Hope is my next right move",
+      "arabic": "الأمل هو خطوتي التالية الصحيحة",
+      "transliteration": "al-amalu huwa khUṭwati al-taaliya aṣ-ṣaḥeeHa",
+      "category": "Hope",
+      "generated_at": "2027-01-02T06:41:34.797960"
+    },
+    {
+      "english": "I let hope guide my hands",
+      "arabic": "أترك الأمل يوجّه يدي",
+      "transliteration": "atruku al-amala yuwajjiha yaday",
+      "category": "Hope",
+      "generated_at": "2027-01-02T06:41:34.797960"
+    },
+    {
+      "english": "Hope keeps the door unlocked",
+      "arabic": "الأمل يبقي الباب غير مقفول",
+      "transliteration": "al-amal yubqee al-baab ghayra maqfuul",
+      "category": "Hope",
+      "generated_at": "2027-01-02T06:41:34.797960"
+    },
+    {
+      "english": "When I stumble, hope re-starts me",
+      "arabic": "عندما أتعثّر، الأمل يعيد تشغيلّي",
+      "transliteration": "ʿindamaa atʿaththar, al-amal yuʿeed tashgheelee",
+      "category": "Hope",
+      "generated_at": "2027-01-02T06:41:34.797960"
+    },
+    {
+      "english": "Hope turns waiting into something useful",
+      "arabic": "الأمل يحوّل الانتظار لشيء مفيد",
+      "transliteration": "al-amal yuḥawwilu al-intidhaar li shay mufeeD",
+      "category": "Hope",
+      "generated_at": "2027-01-02T06:41:34.797960"
+    },
+    {
+      "english": "I build momentum, one rep at a time.",
+      "arabic": "أبني الزخم، خطوة خطوة.",
+      "transliteration": "abni al-zakhm, KHU TWA KHUT WA.",
+      "category": "Perseverance",
+      "generated_at": "2027-01-02T06:41:34.797960"
+    },
+    {
+      "english": "I return to the task, no drama.",
+      "arabic": "أعود للمنجز، بلا أي دراما.",
+      "transliteration": "a'ood lil-munjaz, bila ay dra-ma.",
+      "category": "Perseverance",
+      "generated_at": "2027-01-02T06:41:34.797960"
+    },
+    {
+      "english": "I keep going, even when it feels slow.",
+      "arabic": "أكمِل، حتى لو كان كل شيء بطيئًا.",
+      "transliteration": "ukmilu, hatta law kana kulla shay baTIY'an.",
+      "category": "Perseverance",
+      "generated_at": "2027-01-02T06:41:34.797960"
+    },
+    {
+      "english": "I finish the hard part first.",
+      "arabic": "أنجز الجزء الصعب أولًا.",
+      "transliteration": "an jiz'u al-juz' al-sa'B awalan.",
+      "category": "Perseverance",
+      "generated_at": "2027-01-02T06:41:34.797960"
+    },
+    {
+      "english": "I don’t stop, I adjust my strategy.",
+      "arabic": "لا أتوقف، أغيّر خطتي.",
+      "transliteration": "la atawaqqaf, ughayiru khat-ti.",
+      "category": "Perseverance",
+      "generated_at": "2027-01-02T06:41:34.797960"
+    },
+    {
+      "english": "I show up, then I do a little more.",
+      "arabic": "أحضر، ثم أعمل أكثر قليلًا.",
+      "transliteration": "aHdur, thumma a'mal akthar qaliilan.",
+      "category": "Perseverance",
+      "generated_at": "2027-01-02T06:41:34.797960"
+    },
+    {
+      "english": "I keep my goals visible, today and tomorrow.",
+      "arabic": "أحافظ على وضوح هدفـي، اليوم وغدًا.",
+      "transliteration": "aHafizu 'ala wuDUH hada-fi, alyawm wa ghadan.",
+      "category": "Perseverance",
+      "generated_at": "2027-01-02T06:41:34.797960"
     }
   ],
-  "last_updated": "2027-01-01T07:10:03.149835"
+  "last_updated": "2027-01-02T06:41:34.797960"
 }
